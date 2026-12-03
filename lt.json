@@ -8,7 +8,7 @@
     "2026-12-03",
     "2026-12-04"
   ],
-  "generated": "2026-12-03T09:48:58+00:00",
+  "generated": "2026-12-03T13:20:32+00:00",
   "restaurants": [
     {
       "name": "Bricks Eatery",
@@ -440,69 +440,99 @@
       "url": "https://www.troppo.se/lunch",
       "menus": {
         "Måndag": [
-          "Mandalay Beef Curry Overnight cooked beef chuck, coconut cream, curry, onion, tomato, potato, ginger, garlic, turmeric, cilantro. Complimentary jasmine rice. VEG option served with sweet potato. (Myanmar)",
-          "Chicken Cashew Stir-fry Stir-fried chicken thigh, onion, spring onion, carrot, dried chili, cashew nuts. Complimentary jasmine rice. VEG option served with soy protein. (Chinese-style)"
+          "Mandalay Beef Curry",
+          "Chicken Cashew Stir-fry",
+          "Vegetariskt: Mandalay Beef Curry with sweet potato",
+          "Vegetariskt: Chicken Cashew Stir-fry with soy protein"
         ],
         "Tisdag": [
-          "Mandalay Beef Curry Overnight cooked beef chuck, coconut cream, curry, onion, tomato, potato, ginger, garlic, turmeric, cilantro. Complimentary jasmine rice. VEG option served with sweet potato. (Myanmar)",
-          "Chicken Cashew Stir-fry Stir-fried chicken thigh, onion, spring onion, carrot, dried chili, cashew nuts. Complimentary jasmine rice. VEG option served with soy protein. (Chinese-style)"
+          "Mandalay Beef Curry",
+          "Chicken Cashew Stir-fry",
+          "Vegetariskt: Mandalay Beef Curry with sweet potato",
+          "Vegetariskt: Chicken Cashew Stir-fry with soy protein"
         ],
         "Onsdag": [
-          "Mandalay Beef Curry Overnight cooked beef chuck, coconut cream, curry, onion, tomato, potato, ginger, garlic, turmeric, cilantro. Complimentary jasmine rice. VEG option served with sweet potato. (Myanmar)",
-          "Chicken Cashew Stir-fry Stir-fried chicken thigh, onion, spring onion, carrot, dried chili, cashew nuts. Complimentary jasmine rice. VEG option served with soy protein. (Chinese-style)"
+          "Mandalay Beef Curry",
+          "Chicken Cashew Stir-fry",
+          "Vegetariskt: Mandalay Beef Curry with sweet potato",
+          "Vegetariskt: Chicken Cashew Stir-fry with soy protein"
         ],
         "Torsdag": [
-          "Mandalay Beef Curry Overnight cooked beef chuck, coconut cream, curry, onion, tomato, potato, ginger, garlic, turmeric, cilantro. Complimentary jasmine rice. VEG option served with sweet potato. (Myanmar)",
-          "Chicken Cashew Stir-fry Stir-fried chicken thigh, onion, spring onion, carrot, dried chili, cashew nuts. Complimentary jasmine rice. VEG option served with soy protein. (Chinese-style)"
+          "Mandalay Beef Curry",
+          "Chicken Cashew Stir-fry",
+          "Vegetariskt: Mandalay Beef Curry with sweet potato",
+          "Vegetariskt: Chicken Cashew Stir-fry with soy protein"
         ],
         "Fredag": [
-          "Mandalay Beef Curry Overnight cooked beef chuck, coconut cream, curry, onion, tomato, potato, ginger, garlic, turmeric, cilantro. Complimentary jasmine rice. VEG option served with sweet potato. (Myanmar)",
-          "Chicken Cashew Stir-fry Stir-fried chicken thigh, onion, spring onion, carrot, dried chili, cashew nuts. Complimentary jasmine rice. VEG option served with soy protein. (Chinese-style)"
+          "Mandalay Beef Curry",
+          "Chicken Cashew Stir-fry",
+          "Vegetariskt: Mandalay Beef Curry with sweet potato",
+          "Vegetariskt: Chicken Cashew Stir-fry with soy protein"
         ]
       },
       "weekly": true,
       "en": {
         "Måndag": [
-          "Mandalay beef curry with potato & jasmine rice",
-          "Chicken cashew stir-fry with jasmine rice"
+          "Mandalay beef curry",
+          "Chicken cashew stir-fry",
+          "Vegetarian: Mandalay beef curry with sweet potato",
+          "Vegetarian: Chicken cashew stir-fry with soy protein"
         ],
         "Tisdag": [
-          "Mandalay beef curry with potato & jasmine rice",
-          "Chicken cashew stir-fry with jasmine rice"
+          "Mandalay beef curry",
+          "Chicken cashew stir-fry",
+          "Vegetarian: Mandalay beef curry with sweet potato",
+          "Vegetarian: Chicken cashew stir-fry with soy protein"
         ],
         "Onsdag": [
-          "Mandalay beef curry with potato & jasmine rice",
-          "Chicken cashew stir-fry with jasmine rice"
+          "Mandalay beef curry",
+          "Chicken cashew stir-fry",
+          "Vegetarian: Mandalay beef curry with sweet potato",
+          "Vegetarian: Chicken cashew stir-fry with soy protein"
         ],
         "Torsdag": [
-          "Mandalay beef curry with potato & jasmine rice",
-          "Chicken cashew stir-fry with jasmine rice"
+          "Mandalay beef curry",
+          "Chicken cashew stir-fry",
+          "Vegetarian: Mandalay beef curry with sweet potato",
+          "Vegetarian: Chicken cashew stir-fry with soy protein"
         ],
         "Fredag": [
-          "Mandalay beef curry with potato & jasmine rice",
-          "Chicken cashew stir-fry with jasmine rice"
+          "Mandalay beef curry",
+          "Chicken cashew stir-fry",
+          "Vegetarian: Mandalay beef curry with sweet potato",
+          "Vegetarian: Chicken cashew stir-fry with soy protein"
         ]
       },
       "en_full": {
         "Måndag": [
-          "Mandalay Beef Curry Overnight cooked beef chuck, coconut cream, curry, onion, tomato, potato, ginger, garlic, turmeric, cilantro. Complimentary jasmine rice. VEG option served with sweet potato. (Myanmar)",
-          "Chicken Cashew Stir-fry Stir-fried chicken thigh, onion, spring onion, carrot, dried chili, cashew nuts. Complimentary jasmine rice. VEG option served with soy protein. (Chinese-style)"
+          "Mandalay Beef Curry",
+          "Chicken Cashew Stir-fry",
+          "Vegetarian: Mandalay Beef Curry with sweet potato",
+          "Vegetarian: Chicken Cashew Stir-fry with soy protein"
         ],
         "Tisdag": [
-          "Mandalay Beef Curry Overnight cooked beef chuck, coconut cream, curry, onion, tomato, potato, ginger, garlic, turmeric, cilantro. Complimentary jasmine rice. VEG option served with sweet potato. (Myanmar)",
-          "Chicken Cashew Stir-fry Stir-fried chicken thigh, onion, spring onion, carrot, dried chili, cashew nuts. Complimentary jasmine rice. VEG option served with soy protein. (Chinese-style)"
+          "Mandalay Beef Curry",
+          "Chicken Cashew Stir-fry",
+          "Vegetarian: Mandalay Beef Curry with sweet potato",
+          "Vegetarian: Chicken Cashew Stir-fry with soy protein"
         ],
         "Onsdag": [
-          "Mandalay Beef Curry Overnight cooked beef chuck, coconut cream, curry, onion, tomato, potato, ginger, garlic, turmeric, cilantro. Complimentary jasmine rice. VEG option served with sweet potato. (Myanmar)",
-          "Chicken Cashew Stir-fry Stir-fried chicken thigh, onion, spring onion, carrot, dried chili, cashew nuts. Complimentary jasmine rice. VEG option served with soy protein. (Chinese-style)"
+          "Mandalay Beef Curry",
+          "Chicken Cashew Stir-fry",
+          "Vegetarian: Mandalay Beef Curry with sweet potato",
+          "Vegetarian: Chicken Cashew Stir-fry with soy protein"
         ],
         "Torsdag": [
-          "Mandalay Beef Curry Overnight cooked beef chuck, coconut cream, curry, onion, tomato, potato, ginger, garlic, turmeric, cilantro. Complimentary jasmine rice. VEG option served with sweet potato. (Myanmar)",
-          "Chicken Cashew Stir-fry Stir-fried chicken thigh, onion, spring onion, carrot, dried chili, cashew nuts. Complimentary jasmine rice. VEG option served with soy protein. (Chinese-style)"
+          "Mandalay Beef Curry",
+          "Chicken Cashew Stir-fry",
+          "Vegetarian: Mandalay Beef Curry with sweet potato",
+          "Vegetarian: Chicken Cashew Stir-fry with soy protein"
         ],
         "Fredag": [
-          "Mandalay Beef Curry Overnight cooked beef chuck, coconut cream, curry, onion, tomato, potato, ginger, garlic, turmeric, cilantro. Complimentary jasmine rice. VEG option served with sweet potato. (Myanmar)",
-          "Chicken Cashew Stir-fry Stir-fried chicken thigh, onion, spring onion, carrot, dried chili, cashew nuts. Complimentary jasmine rice. VEG option served with soy protein. (Chinese-style)"
+          "Mandalay Beef Curry",
+          "Chicken Cashew Stir-fry",
+          "Vegetarian: Mandalay Beef Curry with sweet potato",
+          "Vegetarian: Chicken Cashew Stir-fry with soy protein"
         ]
       }
     },
