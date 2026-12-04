@@ -8,7 +8,7 @@
     "2026-12-03",
     "2026-12-04"
   ],
-  "generated": "2026-12-04T09:21:25+00:00",
+  "generated": "2026-12-04T09:35:36+00:00",
   "restaurants": [
     {
       "name": "Bricks Eatery",
@@ -442,32 +442,32 @@
         "Måndag": [
           "Mandalay Beef Curry",
           "Chicken Cashew Stir-fry",
-          "Vegetariskt: VEG option served with sweet potato.",
-          "Vegetariskt: VEG option served with soy protein."
+          "Vegetariskt: Mandalay Beef Curry",
+          "Vegetariskt: Chicken Cashew Stir-fry"
         ],
         "Tisdag": [
           "Mandalay Beef Curry",
           "Chicken Cashew Stir-fry",
-          "Vegetariskt: VEG option served with sweet potato.",
-          "Vegetariskt: VEG option served with soy protein."
+          "Vegetariskt: Mandalay Beef Curry",
+          "Vegetariskt: Chicken Cashew Stir-fry"
         ],
         "Onsdag": [
           "Mandalay Beef Curry",
           "Chicken Cashew Stir-fry",
-          "Vegetariskt: VEG option served with sweet potato.",
-          "Vegetariskt: VEG option served with soy protein."
+          "Vegetariskt: Mandalay Beef Curry",
+          "Vegetariskt: Chicken Cashew Stir-fry"
         ],
         "Torsdag": [
           "Mandalay Beef Curry",
           "Chicken Cashew Stir-fry",
-          "Vegetariskt: VEG option served with sweet potato.",
-          "Vegetariskt: VEG option served with soy protein."
+          "Vegetariskt: Mandalay Beef Curry",
+          "Vegetariskt: Chicken Cashew Stir-fry"
         ],
         "Fredag": [
           "Mandalay Beef Curry",
           "Chicken Cashew Stir-fry",
-          "Vegetariskt: VEG option served with sweet potato.",
-          "Vegetariskt: VEG option served with soy protein."
+          "Vegetariskt: Mandalay Beef Curry",
+          "Vegetariskt: Chicken Cashew Stir-fry"
         ]
       },
       "weekly": true,
@@ -475,64 +475,64 @@
         "Måndag": [
           "Mandalay beef curry",
           "Chicken cashew stir-fry",
-          "Vegetarian: Veg option with sweet potato",
-          "Vegetarian: Veg option with soy protein"
+          "Vegetarian: Mandalay beef curry",
+          "Vegetarian: Chicken cashew stir-fry"
         ],
         "Tisdag": [
           "Mandalay beef curry",
           "Chicken cashew stir-fry",
-          "Vegetarian: Veg option with sweet potato",
-          "Vegetarian: Veg option with soy protein"
+          "Vegetarian: Mandalay beef curry",
+          "Vegetarian: Chicken cashew stir-fry"
         ],
         "Onsdag": [
           "Mandalay beef curry",
           "Chicken cashew stir-fry",
-          "Vegetarian: Veg option with sweet potato",
-          "Vegetarian: Veg option with soy protein"
+          "Vegetarian: Mandalay beef curry",
+          "Vegetarian: Chicken cashew stir-fry"
         ],
         "Torsdag": [
           "Mandalay beef curry",
           "Chicken cashew stir-fry",
-          "Vegetarian: Veg option with sweet potato",
-          "Vegetarian: Veg option with soy protein"
+          "Vegetarian: Mandalay beef curry",
+          "Vegetarian: Chicken cashew stir-fry"
         ],
         "Fredag": [
           "Mandalay beef curry",
           "Chicken cashew stir-fry",
-          "Vegetarian: Veg option with sweet potato",
-          "Vegetarian: Veg option with soy protein"
+          "Vegetarian: Mandalay beef curry",
+          "Vegetarian: Chicken cashew stir-fry"
         ]
       },
       "en_full": {
         "Måndag": [
           "Mandalay Beef Curry",
           "Chicken Cashew Stir-fry",
-          "Vegetarian: VEG option served with sweet potato.",
-          "Vegetarian: VEG option served with soy protein."
+          "Vegetarian: Mandalay Beef Curry",
+          "Vegetarian: Chicken Cashew Stir-fry"
         ],
         "Tisdag": [
           "Mandalay Beef Curry",
           "Chicken Cashew Stir-fry",
-          "Vegetarian: VEG option served with sweet potato.",
-          "Vegetarian: VEG option served with soy protein."
+          "Vegetarian: Mandalay Beef Curry",
+          "Vegetarian: Chicken Cashew Stir-fry"
         ],
         "Onsdag": [
           "Mandalay Beef Curry",
           "Chicken Cashew Stir-fry",
-          "Vegetarian: VEG option served with sweet potato.",
-          "Vegetarian: VEG option served with soy protein."
+          "Vegetarian: Mandalay Beef Curry",
+          "Vegetarian: Chicken Cashew Stir-fry"
         ],
         "Torsdag": [
           "Mandalay Beef Curry",
           "Chicken Cashew Stir-fry",
-          "Vegetarian: VEG option served with sweet potato.",
-          "Vegetarian: VEG option served with soy protein."
+          "Vegetarian: Mandalay Beef Curry",
+          "Vegetarian: Chicken Cashew Stir-fry"
         ],
         "Fredag": [
           "Mandalay Beef Curry",
           "Chicken Cashew Stir-fry",
-          "Vegetarian: VEG option served with sweet potato.",
-          "Vegetarian: VEG option served with soy protein."
+          "Vegetarian: Mandalay Beef Curry",
+          "Vegetarian: Chicken Cashew Stir-fry"
         ]
       }
     },
