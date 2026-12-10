@@ -8,7 +8,7 @@
     "2026-12-10",
     "2026-12-11"
   ],
-  "generated": "2026-12-09T09:49:48+00:00",
+  "generated": "2026-12-10T01:32:44+00:00",
   "restaurants": [
     {
       "name": "Bricks Eatery",
@@ -440,84 +440,84 @@
       "url": "https://www.troppo.se/lunch",
       "menus": {
         "Måndag": [
-          "Gaeng Phed Kai Thai-style red curry, coconut milk, chicken thigh, bamboo shoots, Thai basil. Complimentary jasmine rice. (Thai)",
-          "Kratiem Prik Thai Stir-fried beef, Thai fried garlic, carrots, spring onion, cilantro. Complimentary jasmine rice. (Thai-Chinese)",
-          "Vegetariskt: Gaeng Phed Jae (VEG) Thai-style red curry, coconut milk, \"vegan chicken (soy protein), bamboo shoots, Thai basil. Complimentary jasmine rice. (Thai)"
+          "Gaeng Phed Kai",
+          "Kratiem Prik Thai",
+          "Vegetariskt: Gaeng Phed Jae (VEG)"
         ],
         "Tisdag": [
-          "Gaeng Phed Kai Thai-style red curry, coconut milk, chicken thigh, bamboo shoots, Thai basil. Complimentary jasmine rice. (Thai)",
-          "Kratiem Prik Thai Stir-fried beef, Thai fried garlic, carrots, spring onion, cilantro. Complimentary jasmine rice. (Thai-Chinese)",
-          "Vegetariskt: Gaeng Phed Jae (VEG) Thai-style red curry, coconut milk, \"vegan chicken (soy protein), bamboo shoots, Thai basil. Complimentary jasmine rice. (Thai)"
+          "Gaeng Phed Kai",
+          "Kratiem Prik Thai",
+          "Vegetariskt: Gaeng Phed Jae (VEG)"
         ],
         "Onsdag": [
-          "Gaeng Phed Kai Thai-style red curry, coconut milk, chicken thigh, bamboo shoots, Thai basil. Complimentary jasmine rice. (Thai)",
-          "Kratiem Prik Thai Stir-fried beef, Thai fried garlic, carrots, spring onion, cilantro. Complimentary jasmine rice. (Thai-Chinese)",
-          "Vegetariskt: Gaeng Phed Jae (VEG) Thai-style red curry, coconut milk, \"vegan chicken (soy protein), bamboo shoots, Thai basil. Complimentary jasmine rice. (Thai)"
+          "Gaeng Phed Kai",
+          "Kratiem Prik Thai",
+          "Vegetariskt: Gaeng Phed Jae (VEG)"
         ],
         "Torsdag": [
-          "Gaeng Phed Kai Thai-style red curry, coconut milk, chicken thigh, bamboo shoots, Thai basil. Complimentary jasmine rice. (Thai)",
-          "Kratiem Prik Thai Stir-fried beef, Thai fried garlic, carrots, spring onion, cilantro. Complimentary jasmine rice. (Thai-Chinese)",
-          "Vegetariskt: Gaeng Phed Jae (VEG) Thai-style red curry, coconut milk, \"vegan chicken (soy protein), bamboo shoots, Thai basil. Complimentary jasmine rice. (Thai)"
+          "Gaeng Phed Kai",
+          "Kratiem Prik Thai",
+          "Vegetariskt: Gaeng Phed Jae (VEG)"
         ],
         "Fredag": [
-          "Gaeng Phed Kai Thai-style red curry, coconut milk, chicken thigh, bamboo shoots, Thai basil. Complimentary jasmine rice. (Thai)",
-          "Kratiem Prik Thai Stir-fried beef, Thai fried garlic, carrots, spring onion, cilantro. Complimentary jasmine rice. (Thai-Chinese)",
-          "Vegetariskt: Gaeng Phed Jae (VEG) Thai-style red curry, coconut milk, \"vegan chicken (soy protein), bamboo shoots, Thai basil. Complimentary jasmine rice. (Thai)"
+          "Gaeng Phed Kai",
+          "Kratiem Prik Thai",
+          "Vegetariskt: Gaeng Phed Jae (VEG)"
         ]
       },
       "weekly": true,
       "en": {
         "Måndag": [
-          "Gaeng Phed Kai red curry with chicken",
-          "Kratiem Prik Thai stir-fried beef & garlic",
-          "Vegetarian: Gaeng Phed Jae red curry with vegan chicken"
+          "Gaeng Phed Kai (Red chicken curry)",
+          "Kratiem Prik Thai (Garlic & pepper)",
+          "Vegetarian: Gaeng Phed Jae (Vegetarian red curry)"
         ],
         "Tisdag": [
-          "Gaeng Phed Kai red curry with chicken",
-          "Kratiem Prik Thai stir-fried beef & garlic",
-          "Vegetarian: Gaeng Phed Jae red curry with vegan chicken"
+          "Gaeng Phed Kai (Red chicken curry)",
+          "Kratiem Prik Thai (Garlic & pepper)",
+          "Vegetarian: Gaeng Phed Jae (Vegetarian red curry)"
         ],
         "Onsdag": [
-          "Gaeng Phed Kai red curry with chicken",
-          "Kratiem Prik Thai stir-fried beef & garlic",
-          "Vegetarian: Gaeng Phed Jae red curry with vegan chicken"
+          "Gaeng Phed Kai (Red chicken curry)",
+          "Kratiem Prik Thai (Garlic & pepper)",
+          "Vegetarian: Gaeng Phed Jae (Vegetarian red curry)"
         ],
         "Torsdag": [
-          "Gaeng Phed Kai red curry with chicken",
-          "Kratiem Prik Thai stir-fried beef & garlic",
-          "Vegetarian: Gaeng Phed Jae red curry with vegan chicken"
+          "Gaeng Phed Kai (Red chicken curry)",
+          "Kratiem Prik Thai (Garlic & pepper)",
+          "Vegetarian: Gaeng Phed Jae (Vegetarian red curry)"
         ],
         "Fredag": [
-          "Gaeng Phed Kai red curry with chicken",
-          "Kratiem Prik Thai stir-fried beef & garlic",
-          "Vegetarian: Gaeng Phed Jae red curry with vegan chicken"
+          "Gaeng Phed Kai (Red chicken curry)",
+          "Kratiem Prik Thai (Garlic & pepper)",
+          "Vegetarian: Gaeng Phed Jae (Vegetarian red curry)"
         ]
       },
       "en_full": {
         "Måndag": [
-          "Gaeng Phed Kai Thai-style red curry, coconut milk, chicken thigh, bamboo shoots, Thai basil. Complimentary jasmine rice. (Thai)",
-          "Kratiem Prik Thai Stir-fried beef, Thai fried garlic, carrots, spring onion, cilantro. Complimentary jasmine rice. (Thai-Chinese)",
-          "Vegetarian: Gaeng Phed Jae (VEG) Thai-style red curry, coconut milk, \"vegan chicken (soy protein), bamboo shoots, Thai basil. Complimentary jasmine rice. (Thai)"
+          "Gaeng Phed Kai",
+          "Kratiem Prik Thai",
+          "Vegetarian: Gaeng Phed Jae (VEG)"
         ],
         "Tisdag": [
-          "Gaeng Phed Kai Thai-style red curry, coconut milk, chicken thigh, bamboo shoots, Thai basil. Complimentary jasmine rice. (Thai)",
-          "Kratiem Prik Thai Stir-fried beef, Thai fried garlic, carrots, spring onion, cilantro. Complimentary jasmine rice. (Thai-Chinese)",
-          "Vegetarian: Gaeng Phed Jae (VEG) Thai-style red curry, coconut milk, \"vegan chicken (soy protein), bamboo shoots, Thai basil. Complimentary jasmine rice. (Thai)"
+          "Gaeng Phed Kai",
+          "Kratiem Prik Thai",
+          "Vegetarian: Gaeng Phed Jae (VEG)"
         ],
         "Onsdag": [
-          "Gaeng Phed Kai Thai-style red curry, coconut milk, chicken thigh, bamboo shoots, Thai basil. Complimentary jasmine rice. (Thai)",
-          "Kratiem Prik Thai Stir-fried beef, Thai fried garlic, carrots, spring onion, cilantro. Complimentary jasmine rice. (Thai-Chinese)",
-          "Vegetarian: Gaeng Phed Jae (VEG) Thai-style red curry, coconut milk, \"vegan chicken (soy protein), bamboo shoots, Thai basil. Complimentary jasmine rice. (Thai)"
+          "Gaeng Phed Kai",
+          "Kratiem Prik Thai",
+          "Vegetarian: Gaeng Phed Jae (VEG)"
         ],
         "Torsdag": [
-          "Gaeng Phed Kai Thai-style red curry, coconut milk, chicken thigh, bamboo shoots, Thai basil. Complimentary jasmine rice. (Thai)",
-          "Kratiem Prik Thai Stir-fried beef, Thai fried garlic, carrots, spring onion, cilantro. Complimentary jasmine rice. (Thai-Chinese)",
-          "Vegetarian: Gaeng Phed Jae (VEG) Thai-style red curry, coconut milk, \"vegan chicken (soy protein), bamboo shoots, Thai basil. Complimentary jasmine rice. (Thai)"
+          "Gaeng Phed Kai",
+          "Kratiem Prik Thai",
+          "Vegetarian: Gaeng Phed Jae (VEG)"
         ],
         "Fredag": [
-          "Gaeng Phed Kai Thai-style red curry, coconut milk, chicken thigh, bamboo shoots, Thai basil. Complimentary jasmine rice. (Thai)",
-          "Kratiem Prik Thai Stir-fried beef, Thai fried garlic, carrots, spring onion, cilantro. Complimentary jasmine rice. (Thai-Chinese)",
-          "Vegetarian: Gaeng Phed Jae (VEG) Thai-style red curry, coconut milk, \"vegan chicken (soy protein), bamboo shoots, Thai basil. Complimentary jasmine rice. (Thai)"
+          "Gaeng Phed Kai",
+          "Kratiem Prik Thai",
+          "Vegetarian: Gaeng Phed Jae (VEG)"
         ]
       }
     },
@@ -945,6 +945,10 @@
     }
   ],
   "errors": [
-    "Troppo: parser found 0 dishes — menu read by Gemini instead, fix the parser"
+    "Bricks Eatery: parsed 0 dishes (Gemini fallback: Gemini found no menu on the page) (kept previous)",
+    "Restaurang Edison: parsed 0 dishes (Gemini fallback: Gemini found no menu on the page) (kept previous)",
+    "Troppo: parser found 0 dishes — menu read by Gemini instead, fix the parser",
+    "Matstudio Kungsmarken: HTTPSConnectionPool(host='www.matstudiokungsmarken.se', port=443): Max retries exceeded with url: /lunch/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.matstudiokungsmarken.se', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")) (kept previous)",
+    "Inspira: parsed 0 dishes (Gemini fallback: Gemini found no menu on the page) (kept previous)"
   ]
 }
