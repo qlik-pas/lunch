@@ -8,7 +8,7 @@
     "2026-12-17",
     "2026-12-18"
   ],
-  "generated": "2026-12-14T09:21:24+00:00",
+  "generated": "2026-12-14T09:50:28+00:00",
   "restaurants": [
     {
       "name": "Bricks Eatery",
@@ -366,69 +366,69 @@
       "url": "https://www.troppo.se/lunch",
       "menus": {
         "Måndag": [
-          "Giew Gai Nan - Chicken Dumpling Soup",
-          "Vegetariskt: Giew Hed Nan - Mushroom Dumpling Soup"
+          "Giew Gai Nan - Chicken Dumpling Soup Chicken dumplings in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)",
+          "Giew Hed Nan - Mushroom Dumpling Soup King oyster, shiitake mushrooms in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)"
         ],
         "Tisdag": [
-          "Giew Gai Nan - Chicken Dumpling Soup",
-          "Vegetariskt: Giew Hed Nan - Mushroom Dumpling Soup"
+          "Giew Gai Nan - Chicken Dumpling Soup Chicken dumplings in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)",
+          "Giew Hed Nan - Mushroom Dumpling Soup King oyster, shiitake mushrooms in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)"
         ],
         "Onsdag": [
-          "Giew Gai Nan - Chicken Dumpling Soup",
-          "Vegetariskt: Giew Hed Nan - Mushroom Dumpling Soup"
+          "Giew Gai Nan - Chicken Dumpling Soup Chicken dumplings in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)",
+          "Giew Hed Nan - Mushroom Dumpling Soup King oyster, shiitake mushrooms in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)"
         ],
         "Torsdag": [
-          "Giew Gai Nan - Chicken Dumpling Soup",
-          "Vegetariskt: Giew Hed Nan - Mushroom Dumpling Soup"
+          "Giew Gai Nan - Chicken Dumpling Soup Chicken dumplings in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)",
+          "Giew Hed Nan - Mushroom Dumpling Soup King oyster, shiitake mushrooms in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)"
         ],
         "Fredag": [
-          "Giew Gai Nan - Chicken Dumpling Soup",
-          "Vegetariskt: Giew Hed Nan - Mushroom Dumpling Soup"
+          "Giew Gai Nan - Chicken Dumpling Soup Chicken dumplings in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)",
+          "Giew Hed Nan - Mushroom Dumpling Soup King oyster, shiitake mushrooms in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)"
         ]
       },
       "weekly": true,
       "en": {
         "Måndag": [
-          "Giew Gai Nan - Chicken dumpling soup",
-          "Vegetarian: Giew Hed Nan - Mushroom dumpling soup"
+          "Giew Gai Nan - Chicken dumpling soup in daikon broth",
+          "Giew Hed Nan - Mushroom dumpling soup in daikon broth"
         ],
         "Tisdag": [
-          "Giew Gai Nan - Chicken dumpling soup",
-          "Vegetarian: Giew Hed Nan - Mushroom dumpling soup"
+          "Giew Gai Nan - Chicken dumpling soup in daikon broth",
+          "Giew Hed Nan - Mushroom dumpling soup in daikon broth"
         ],
         "Onsdag": [
-          "Giew Gai Nan - Chicken dumpling soup",
-          "Vegetarian: Giew Hed Nan - Mushroom dumpling soup"
+          "Giew Gai Nan - Chicken dumpling soup in daikon broth",
+          "Giew Hed Nan - Mushroom dumpling soup in daikon broth"
         ],
         "Torsdag": [
-          "Giew Gai Nan - Chicken dumpling soup",
-          "Vegetarian: Giew Hed Nan - Mushroom dumpling soup"
+          "Giew Gai Nan - Chicken dumpling soup in daikon broth",
+          "Giew Hed Nan - Mushroom dumpling soup in daikon broth"
         ],
         "Fredag": [
-          "Giew Gai Nan - Chicken dumpling soup",
-          "Vegetarian: Giew Hed Nan - Mushroom dumpling soup"
+          "Giew Gai Nan - Chicken dumpling soup in daikon broth",
+          "Giew Hed Nan - Mushroom dumpling soup in daikon broth"
         ]
       },
       "en_full": {
         "Måndag": [
-          "Giew Gai Nan - Chicken Dumpling Soup",
-          "Vegetarian: Giew Hed Nan - Mushroom Dumpling Soup"
+          "Giew Gai Nan - Chicken Dumpling Soup Chicken dumplings in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)",
+          "Giew Hed Nan - Mushroom Dumpling Soup King oyster, shiitake mushrooms in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)"
         ],
         "Tisdag": [
-          "Giew Gai Nan - Chicken Dumpling Soup",
-          "Vegetarian: Giew Hed Nan - Mushroom Dumpling Soup"
+          "Giew Gai Nan - Chicken Dumpling Soup Chicken dumplings in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)",
+          "Giew Hed Nan - Mushroom Dumpling Soup King oyster, shiitake mushrooms in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)"
         ],
         "Onsdag": [
-          "Giew Gai Nan - Chicken Dumpling Soup",
-          "Vegetarian: Giew Hed Nan - Mushroom Dumpling Soup"
+          "Giew Gai Nan - Chicken Dumpling Soup Chicken dumplings in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)",
+          "Giew Hed Nan - Mushroom Dumpling Soup King oyster, shiitake mushrooms in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)"
         ],
         "Torsdag": [
-          "Giew Gai Nan - Chicken Dumpling Soup",
-          "Vegetarian: Giew Hed Nan - Mushroom Dumpling Soup"
+          "Giew Gai Nan - Chicken Dumpling Soup Chicken dumplings in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)",
+          "Giew Hed Nan - Mushroom Dumpling Soup King oyster, shiitake mushrooms in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)"
         ],
         "Fredag": [
-          "Giew Gai Nan - Chicken Dumpling Soup",
-          "Vegetarian: Giew Hed Nan - Mushroom Dumpling Soup"
+          "Giew Gai Nan - Chicken Dumpling Soup Chicken dumplings in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)",
+          "Giew Hed Nan - Mushroom Dumpling Soup King oyster, shiitake mushrooms in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)"
         ]
       }
     },
