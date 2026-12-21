@@ -8,7 +8,7 @@
     "2026-12-24",
     "2026-12-25"
   ],
-  "generated": "2026-12-21T09:05:32+00:00",
+  "generated": "2026-12-21T09:19:06+00:00",
   "restaurants": [
     {
       "name": "Bricks Eatery",
@@ -245,13 +245,72 @@
       "name": "Troppo",
       "url": "https://www.troppo.se/lunch",
       "menus": {
-        "Måndag": [],
-        "Tisdag": [],
-        "Onsdag": [],
-        "Torsdag": [],
-        "Fredag": []
+        "Måndag": [
+          "Paneang & Rooster Patties",
+          "Vegetariskt: Paneang Citrus Grilled Celeriac (V)"
+        ],
+        "Tisdag": [
+          "Paneang & Rooster Patties",
+          "Vegetariskt: Paneang Citrus Grilled Celeriac (V)"
+        ],
+        "Onsdag": [
+          "Paneang & Rooster Patties",
+          "Vegetariskt: Paneang Citrus Grilled Celeriac (V)"
+        ],
+        "Torsdag": [
+          "Paneang & Rooster Patties",
+          "Vegetariskt: Paneang Citrus Grilled Celeriac (V)"
+        ],
+        "Fredag": [
+          "Paneang & Rooster Patties",
+          "Vegetariskt: Paneang Citrus Grilled Celeriac (V)"
+        ]
       },
-      "weekly": true
+      "weekly": true,
+      "en": {
+        "Måndag": [
+          "Paneang & rooster patties",
+          "Vegetarian: Paneang citrus grilled celeriac"
+        ],
+        "Tisdag": [
+          "Paneang & rooster patties",
+          "Vegetarian: Paneang citrus grilled celeriac"
+        ],
+        "Onsdag": [
+          "Paneang & rooster patties",
+          "Vegetarian: Paneang citrus grilled celeriac"
+        ],
+        "Torsdag": [
+          "Paneang & rooster patties",
+          "Vegetarian: Paneang citrus grilled celeriac"
+        ],
+        "Fredag": [
+          "Paneang & rooster patties",
+          "Vegetarian: Paneang citrus grilled celeriac"
+        ]
+      },
+      "en_full": {
+        "Måndag": [
+          "Paneang & Rooster Patties",
+          "Vegetarian: Paneang Citrus Grilled Celeriac (V)"
+        ],
+        "Tisdag": [
+          "Paneang & Rooster Patties",
+          "Vegetarian: Paneang Citrus Grilled Celeriac (V)"
+        ],
+        "Onsdag": [
+          "Paneang & Rooster Patties",
+          "Vegetarian: Paneang Citrus Grilled Celeriac (V)"
+        ],
+        "Torsdag": [
+          "Paneang & Rooster Patties",
+          "Vegetarian: Paneang Citrus Grilled Celeriac (V)"
+        ],
+        "Fredag": [
+          "Paneang & Rooster Patties",
+          "Vegetarian: Paneang Citrus Grilled Celeriac (V)"
+        ]
+      }
     },
     {
       "name": "Matstudio Kungsmarken",
@@ -498,7 +557,6 @@
   "errors": [
     "Smaka på Kina: HTTPSConnectionPool(host='www.smakapakina.se', port=443): Max retries exceeded with url: /meny (Caused by NameResolutionError(\"HTTPSConnection(host='www.smakapakina.se', port=443): Failed to resolve 'www.smakapakina.se' ([Errno -2] Name or service not known)\"))",
     "Troppo: parser found 0 dishes — menu read by Gemini instead, fix the parser",
-    "Troppo: sidan visar vecka 51, väntar på vecka 52",
     "Bryggan: sidan visar vecka 51, väntar på vecka 52"
   ]
 }
