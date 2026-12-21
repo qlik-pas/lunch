@@ -1,103 +1,52 @@
 {
-  "week": 51,
-  "range": "14–18 dec",
+  "week": 52,
+  "range": "21–25 dec",
   "dates": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18"
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25"
   ],
-  "generated": "2026-12-18T12:27:02+00:00",
+  "generated": "2026-12-21T09:05:32+00:00",
   "restaurants": [
     {
       "name": "Bricks Eatery",
       "url": "https://brickseatery.se/lunch",
       "menus": {
         "Måndag": [
-          "Ramen med bakat ägg, tofu, svamp, salladslök, äggnudlar, noori, chili och koriander",
-          "Färsbiffar med rostad potatis, whiskeysås, rostad zucchinin, champinjoner, rödlök och kruspersilja",
-          "Grön thaicurry med kyckling, kokosmjölk, grönsaker, ris, koriander och lime"
+          "Pasta med svampsås, lagrad ost, gröna bönor och purjolök",
+          "Kålpudding med gräddsås, potatis, spetskål, kruspersilja och rädisa",
+          "Kyckling med jordnötssås, ris, rostade grönsaker, böngroddar, vårlök och chili"
         ],
         "Tisdag": [
-          "Pasta med rostad tomatsås, burrata, basilika, citron och ruccola",
-          "Schnitzel med rostad potatis, skysås, sardell/citron kryddsmör, ärtor, kål och persilja",
-          "Mozzarella, tomatsås, flankstek, bearnaisesås och purjolök"
+          "Indisk curry med linser, paprika, lök och blomkål, kokosmjölk ris, papadums och yoghurt",
+          "Pepparstekt “Black Angus Flap Steak” med klyftpotatis, bearnaisesås, bakad tomat och persilja"
         ],
-        "Onsdag": [
-          "Krispig getost med bulgursallad, valnötter, örtmarinerad gurka, soltorkad tomat och picklad lök",
-          "Helstekt fläskytterfilé med dragonsås, potatisstomp, gröna bönor och morot",
-          "Asiatiska fiskfärsbiffar med stekt ris, broccoli, gurka, wakame, chili och jordnötter",
-          "Mozzarella, tomatsås, flankstek, bearnaisesås och purjolök"
-        ],
-        "Torsdag": [
-          "Indisk \"palak paneer\" med ris, krämig ost, tomat, lök, koriander och naanbröd",
-          "BBQ- kycklingklubbfile med coleslaw, timjanrostad potatis, majs, vårlök, tomat och chili",
-          "Mozzarella, tomatsås, flankstek, bearnaisesås och purjolök",
-          "Bonus: äppelpaj med vaniljgrädde"
-        ],
-        "Fredag": [
-          "Tacolasagne med keso, vegofärs, lök, ost, nachos, tomat och avokadokräm",
-          "Pulled pork burgare med jalapenomajonnäs, bönor, krossade nachos, picklad lök och sallad",
-          "Spicy beef med ostronsås, nudelsallad, böngroddar, morot, stekt ägg och sesam"
-        ]
+        "Onsdag": [],
+        "Torsdag": [],
+        "Fredag": []
       },
       "en": {
         "Måndag": [
-          "Ramen with baked egg, tofu & noodles",
-          "Minced beef patties with roasted potatoes & whiskey sauce",
-          "Green Thai curry with chicken, coconut milk & rice"
+          "Pasta with mushroom sauce & aged cheese",
+          "Cabbage pudding with cream sauce & potatoes",
+          "Chicken with peanut sauce & rice"
         ],
         "Tisdag": [
-          "Pasta with roasted tomato sauce, burrata & basil",
-          "Schnitzel with roasted potatoes, gravy & herb butter",
-          "Mozzarella, tomato sauce, flank steak & béarnaise"
-        ],
-        "Onsdag": [
-          "Crispy goat cheese with bulgur salad & walnuts",
-          "Roasted pork loin with tarragon sauce & potato mash",
-          "Asian fish patties with fried rice, broccoli & peanuts",
-          "Mozzarella, tomato sauce, flank steak & béarnaise"
-        ],
-        "Torsdag": [
-          "Palak paneer with rice, cheese & naan",
-          "BBQ chicken drumsticks with coleslaw & potatoes",
-          "Mozzarella, tomato sauce, flank steak & béarnaise",
-          "Bonus: apple pie with vanilla cream"
-        ],
-        "Fredag": [
-          "Taco lasagna with cottage cheese, veg mince & nachos",
-          "Pulled pork burger with jalapeño mayo & fries",
-          "Spicy beef with oyster sauce, noodle salad & fried egg"
+          "Indian lentil curry with rice & papadums",
+          "Black Angus flap steak with potato wedges & béarnaise"
         ]
       },
       "en_full": {
         "Måndag": [
-          "Ramen with baked egg, tofu, mushrooms, scallions, egg noodles, nori, chili and cilantro",
-          "Ground meat patties with roasted potatoes, whiskey sauce, roasted zucchini, button mushrooms, red onion and curly parsley",
-          "Green Thai curry with chicken, coconut milk, vegetables, rice, cilantro and lime"
+          "Pasta with mushroom sauce, aged cheese, green beans and leek",
+          "Cabbage pudding with cream sauce, potatoes, pointed cabbage, curly parsley and radish",
+          "Chicken with peanut sauce, rice, roasted vegetables, bean sprouts, spring onion and chili"
         ],
         "Tisdag": [
-          "Pasta with roasted tomato sauce, burrata, basil, lemon and arugula",
-          "Schnitzel with roasted potatoes, gravy, anchovy/lemon compound butter, peas, cabbage and parsley",
-          "Mozzarella, tomato sauce, flank steak, bearnaise sauce and leek"
-        ],
-        "Onsdag": [
-          "Crispy goat cheese with bulgur salad, walnuts, herb-marinated cucumber, sun-dried tomato and pickled onion",
-          "Roast pork loin with tarragon sauce, crushed potatoes, green beans and carrot",
-          "Asian fish patties with fried rice, broccoli, cucumber, wakame, chili and peanuts",
-          "Mozzarella, tomato sauce, flank steak, bearnaise sauce and leek"
-        ],
-        "Torsdag": [
-          "Indian \"palak paneer\" with rice, creamy cheese, tomato, onion, cilantro and naan bread",
-          "BBQ chicken thigh fillet with coleslaw, thyme-roasted potatoes, corn, spring onion, tomato and chili",
-          "Mozzarella, tomato sauce, flank steak, bearnaise sauce and leek",
-          "Bonus: apple pie with vanilla cream"
-        ],
-        "Fredag": [
-          "Taco lasagna with cottage cheese, vegetarian mince, onion, cheese, nachos, tomato and avocado cream",
-          "Pulled pork burger with jalapeño mayonnaise, beans, crushed nachos, pickled onion and salad",
-          "Spicy beef with oyster sauce, noodle salad, bean sprouts, carrot, fried egg and sesame"
+          "Indian curry with lentils, bell pepper, onion and cauliflower, coconut milk, rice, papadums and yoghurt",
+          "Pepper-fried Black Angus Flap Steak with wedge potatoes, béarnaise sauce, baked tomato and parsley"
         ]
       }
     },
@@ -105,90 +54,30 @@
       "name": "Eatery",
       "url": "https://www.eatery.se/lund/lunchmeny",
       "menus": {
-        "Måndag": [
-          "Friterad kyckling gochujangglaze, kålsallad, kimchimajonnäs, jasminris med sesam och lökkrisp",
-          "Bakad sej rostade betor, gräslökshollandaise, dillpotatis och rostade pumpakärnor",
-          "Vegetarisk kung pao blomkål, paprika, tofu, jordnötter och ris"
-        ],
+        "Måndag": [],
         "Tisdag": [
-          "Mustig stifado på högrev kanel och rödvin, bakad lök, klyftpotatis och vitlöksyoghurt",
-          "Saffransbakad kummel gurka, räkor, dill, krämig skaldjurssås och potatismos",
-          "Vegobolognese sallad på bönor, tomat och linser",
           "Bonus: något sött till kaffet"
         ],
-        "Onsdag": [
-          "Nattbakad fläskkarré salsa verde, parmesanrostad klyftpotatis, bakad palsternacka och skysås",
-          "Bakad kungsfisk gubbröra, hyvlad morotssallad, dill- och citronpotatis samt krassekräm",
-          "Pankopanerade potatis- och kikärtsbiffar rostad kål, currykräm och örtbulgur"
-        ],
+        "Onsdag": [],
         "Torsdag": [
-          "Köttfärslimpa svampsås, dragonrostad potatis, pressgurka och rårörda lingon",
-          "Goansk fiskgryta raita, picklad lök, kokos, naanbröd och basmatiris",
-          "Potatis- och purjolökssoppa blomkålscouscous",
           "Bonus: pannkakor, lättvispad grädde och hemmagjord sylt"
         ],
-        "Fredag": [
-          "Mozzarella- och tomatgratinerad kyckling gremolata, klyftpotatis, ruccolasallad och vitlökskräm",
-          "Sesamstekt sej soja- och ingefärsbakad pak choi, chiliolja, gochujangmajonnäs och ris",
-          "Palak paneer spenat, tomat, kokos, rostad paprika, kikärtssallad och basmatiris"
-        ]
+        "Fredag": []
       },
       "en": {
-        "Måndag": [
-          "Fried chicken with gochujang glaze & kimchi mayo",
-          "Baked saithe with roasted beets & chive hollandaise",
-          "Vegetarian kung pao cauliflower with tofu & peanuts"
-        ],
         "Tisdag": [
-          "Beef stifado with cinnamon, red wine & garlic yogurt",
-          "Saffron-baked hake with shrimp, dill & shellfish sauce",
-          "Veggie bolognese with bean, tomato & lentil salad",
-          "Bonus: something sweet for the coffee"
-        ],
-        "Onsdag": [
-          "Slow-baked pork collar with salsa verde & roasted potatoes",
-          "Baked redfish with gubbröra & dill potatoes",
-          "Panko-crusted potato & chickpea patties with curry cream"
+          "Bonus: något sött till kaffet"
         ],
         "Torsdag": [
-          "Meatloaf with mushroom sauce, tarragon potatoes & lingonberries",
-          "Goan fish stew with raita, coconut & naan",
-          "Potato & leek soup with cauliflower couscous",
-          "Bonus: pancakes with whipped cream & jam"
-        ],
-        "Fredag": [
-          "Mozzarella & tomato-gratinated chicken with gremolata",
-          "Sesame-fried saithe with pak choi & gochujang mayo",
-          "Palak paneer with spinach, tomato, coconut & rice"
+          "Bonus: pancakes, whipped cream & homemade jam"
         ]
       },
       "en_full": {
-        "Måndag": [
-          "Fried chicken gochujang glaze, cabbage salad, kimchi mayonnaise, jasmine rice with sesame and crispy onion",
-          "Baked saithe roasted beets, chive hollandaise, dill potatoes and roasted pumpkin seeds",
-          "Vegetarian kung pao cauliflower, bell pepper, tofu, peanuts and rice"
-        ],
         "Tisdag": [
-          "Rich stifado of chuck roll cinnamon and red wine, baked onion, potato wedges and garlic yogurt",
-          "Saffron-baked hake cucumber, shrimp, dill, creamy shellfish sauce and mashed potatoes",
-          "Vegetarian bolognese salad of beans, tomato and lentils",
-          "Bonus: something sweet with the coffee"
-        ],
-        "Onsdag": [
-          "Overnight-baked pork collar salsa verde, parmesan-roasted potato wedges, baked parsnip and gravy",
-          "Baked redfish gubbröra, shaved carrot salad, dill and lemon potatoes and cress cream",
-          "Panko-breaded potato and chickpea patties roasted cabbage, curry cream and herb bulgur"
+          "Bonus: något sött till kaffet"
         ],
         "Torsdag": [
-          "Meatloaf mushroom sauce, tarragon-roasted potatoes, pickled pressed cucumber and lingonberries",
-          "Goan fish stew raita, pickled onion, coconut, naan bread and basmati rice",
-          "Potato and leek soup cauliflower couscous",
           "Bonus: pancakes, lightly whipped cream and homemade jam"
-        ],
-        "Fredag": [
-          "Mozzarella and tomato-gratinated chicken gremolata, potato wedges, arugula salad and garlic cream",
-          "Sesame-fried saithe soy- and ginger-baked pak choi, chili oil, gochujang mayonnaise and rice",
-          "Palak paneer spinach, tomato, coconut, roasted bell pepper, chickpea salad and basmati rice"
         ]
       }
     },
@@ -196,88 +85,11 @@
       "name": "Smaka på Kina",
       "url": "https://www.smakapakina.se/meny",
       "menus": {
-        "Måndag": [
-          "General Tsos kyckling (左宗棠鸡)",
-          "Fläsk med grönabönor (四季豆炒肉)",
-          "Snabbstekt blomkål (干锅花菜)"
-        ],
-        "Tisdag": [
-          "Biff med tomat och ägg (番茄滑蛋牛肉)",
-          "Kryddig grillad kycklingvingar (辣烤鸡翅)",
-          "Snabbstekt spetskål (手撕包菜)"
-        ],
-        "Onsdag": [
-          "Dongpo sidfläsk (东坡肉)",
-          "Kyckling med chili olja sås (口水鸡)",
-          "Potatis strimlor med paprika (彩椒土豆丝)",
-          "Tofu med honungsås (蜜汁豆腐)"
-        ],
-        "Torsdag": [
-          "Ångkokt fläsk med senapskål (梅菜扣肉)",
-          "Spicy pot mix (麻辣香锅)",
-          "Homestyle tofu (家常豆腐)"
-        ],
-        "Fredag": [
-          "Sötsur fläsk med anannas (菠萝古老肉)",
-          "Gult  bräserad biff (黄焖牛肉)",
-          "Selleri med cashewnötter och liljalök (腰果百合西芹)"
-        ]
-      },
-      "en": {
-        "Måndag": [
-          "General Tso's chicken",
-          "Pork with green beans",
-          "Quick-fried cauliflower"
-        ],
-        "Tisdag": [
-          "Beef with tomato & egg",
-          "Spicy grilled chicken wings",
-          "Quick-fried pointed cabbage"
-        ],
-        "Onsdag": [
-          "Dongpo pork belly",
-          "Chicken with chili oil sauce",
-          "Potato strips with bell pepper",
-          "Tofu with honey sauce"
-        ],
-        "Torsdag": [
-          "Steamed pork with mustard greens",
-          "Spicy hot pot mix",
-          "Homestyle tofu"
-        ],
-        "Fredag": [
-          "Sweet & sour pork with pineapple",
-          "Yellow braised beef",
-          "Celery with cashew nuts & lily bulb"
-        ]
-      },
-      "en_full": {
-        "Måndag": [
-          "General Tso's chicken",
-          "Pork with green beans",
-          "Quick-fried cauliflower"
-        ],
-        "Tisdag": [
-          "Beef with tomato and egg",
-          "Spicy grilled chicken wings",
-          "Quick-fried pointed cabbage"
-        ],
-        "Onsdag": [
-          "Dongpo pork belly",
-          "Chicken with chili oil sauce",
-          "Shredded potatoes with bell pepper",
-          "Tofu with honey sauce"
-        ],
-        "Torsdag": [
-          "Steamed pork with mustard greens",
-          "Spicy pot mix",
-          "Homestyle tofu"
-        ],
-        "Fredag": [
-          "Sweet and sour pork with pineapple",
-          "Yellow braised beef",
-          "Celery with cashew nuts and lily bulb"
-        ]
+        "Måndag": [],
+        "Tisdag": [],
+        "Onsdag": [],
+        "Torsdag": [],
+        "Fredag": []
       }
     },
     {
@@ -285,83 +97,77 @@
       "url": "https://restaurangedison.se/lunch/",
       "menus": {
         "Måndag": [
-          "Tortellini/krämig tomatsås/zucchini/rödlök",
-          "Pannbiff/gräddsås/lingon/pressgurka",
-          "KycklingKorma/ris/morot/russin"
+          "Linsgryta/ris/pumpa/halloumi/koriander",
+          "Kroppkakor/lingon/brynt smör/rostad kål/äpple",
+          "Kyckling Rödcurry/ris/böngrodd/koriander/blomkål"
         ],
         "Tisdag": [
-          "Potatistortilla/lök/paprika/oliver",
-          "Fläsk/apelsinsås/grönkål/rostad morot",
-          "Bobotie/ris/mandel/mangochutney"
+          "Vegbiff/rostad potatis/paprikacreme/ruccola",
+          "Oxfärslimpa/grönpepparsås/stekt potatis",
+          "PulledPork/brioche/rödkål/senapscreme"
         ],
         "Onsdag": [
-          "Ostpanerad aubergine/tomatsås/saffransris",
-          "ButchersSteak/pommes/bea/haricotverts",
-          "Fläskgryta/jordnöt/ris/koriander"
+          "Dillgryta/ostronskivling/kokt potatis/morot",
+          "Kålpudding/kokt potatis/gräddsås/lingon"
         ],
         "Torsdag": [
-          "Potatisbullar/lingon/rostad savoykål/bakat äpple",
-          "Panerad torsk/gubbaröra/potatis/citron",
-          "Schnitzel/sardellsky/rostad potatis/ärtor"
+          "GOD JUL!",
+          "World Wide"
         ],
         "Fredag": [
-          "VegGulasch/vitlöksbröd/persilja",
-          "Färsbiff/kryddsmör/rödvinssky/potatishalva",
-          "StickyChicken/ostronsås/purjolök/paprika/cashew"
+          "Local",
+          "World Wide",
+          "SE LUNCHMENYN"
         ]
       },
       "en": {
         "Måndag": [
-          "Tortellini with creamy tomato sauce & zucchini",
-          "Beef patties with cream sauce & lingonberries",
-          "Chicken korma with rice & raisins"
+          "Lentil stew with rice, pumpkin & halloumi",
+          "Potato dumplings with lingonberries & browned butter",
+          "Chicken red curry with rice & vegetables"
         ],
         "Tisdag": [
-          "Potato tortilla with onion, peppers & olives",
-          "Pork with orange sauce & kale",
-          "Bobotie with rice & mango chutney"
+          "Veggie patty with roasted potatoes & pepper cream",
+          "Beef meatloaf with green pepper sauce & fried potatoes",
+          "Pulled pork in brioche with red cabbage"
         ],
         "Onsdag": [
-          "Cheese-crusted eggplant with tomato sauce & saffron rice",
-          "Butcher's steak with fries & béarnaise",
-          "Pork & peanut stew with rice"
+          "Dill stew with oyster mushrooms, boiled potatoes & carrots",
+          "Cabbage pudding with boiled potatoes & cream sauce"
         ],
         "Torsdag": [
-          "Potato cakes with lingonberries & roasted savoy cabbage",
-          "Breaded cod with gubbröra & potatoes",
-          "Schnitzel with anchovy jus & roast potatoes"
+          "GOD JUL!",
+          "World Wide"
         ],
         "Fredag": [
-          "Vegetarian goulash with garlic bread",
-          "Ground beef patty with herb butter & red wine jus",
-          "Sticky chicken with oyster sauce & cashews"
+          "Local",
+          "World Wide",
+          "SE LUNCHMENYN"
         ]
       },
       "en_full": {
         "Måndag": [
-          "Tortellini/creamy tomato sauce/zucchini/red onion",
-          "Beef patties/cream sauce/lingonberries/pressed cucumber",
-          "Chicken Korma/rice/carrot/raisins"
+          "Lentil stew/rice/pumpkin/halloumi/coriander",
+          "Potato dumplings (Kroppkakor)/lingonberries/browned butter/roasted cabbage/apple",
+          "Chicken Red Curry/rice/bean sprout/coriander/cauliflower"
         ],
         "Tisdag": [
-          "Potato tortilla/onion/bell pepper/olives",
-          "Pork/orange sauce/kale/roasted carrot",
-          "Bobotie/rice/almond/mango chutney"
+          "Veggie patty/roasted potato/bell pepper cream/arugula",
+          "Beef mince loaf/green pepper sauce/fried potato",
+          "Pulled Pork/brioche/red cabbage/mustard cream"
         ],
         "Onsdag": [
-          "Cheese-breaded eggplant/tomato sauce/saffron rice",
-          "Butcher's Steak/fries/béarnaise sauce/haricots verts",
-          "Pork stew/peanut/rice/coriander"
+          "Dill stew/oyster mushroom/boiled potato/carrot",
+          "Cabbage pudding/boiled potato/cream sauce/lingonberries"
         ],
         "Torsdag": [
-          "Potato cakes/lingonberries/roasted Savoy cabbage/baked apple",
-          "Breaded cod/egg and anchovy mix (gubbröra)/potatoes/lemon",
-          "Schnitzel/anchovy pan juices/roasted potatoes/peas"
+          "GOD JUL!",
+          "World Wide"
         ],
         "Fredag": [
-          "Vegetable Goulash/garlic bread/parsley",
-          "Minced beef steak/herb butter/red wine sauce/potato half",
-          "Sticky Chicken/oyster sauce/leek/bell pepper/cashew"
+          "Local",
+          "World Wide",
+          "SE LUNCHMENYN"
         ]
       }
     },
@@ -370,68 +176,68 @@
       "url": "https://www.kantinlund.se/",
       "menus": {
         "Måndag": [
-          ": Kamben – julmust & ingefäraglaze – rostad potatis – aioli – picklad kål – grönkål",
+          "Brässerat Högrev – gul chilimajo – rostad lök – pickles – rostad palsternacka – sky – kokt potatis",
           "Vegetariskt: Friterad polenta – äpple & misokräm – svamp – lingon – ruccola – grana padano"
         ],
         "Tisdag": [
-          ": Kalvgryta i dill – kokt potatis – rostad morot – pickles – rostad lök – dill",
+          "Råbiff – Oxtartar – dijonaise – krispig lök – rostad gulbeta – cornichons – örter",
           "Vegetariskt: Friterad polenta – äpple & misokräm – svamp – lingon – ruccola – grana padano"
         ],
         "Onsdag": [
-          ": Nattbakat högrev – bearnaisemajonnäs – rostad blomkål – potatis – skysås – pickles – dill",
+          "Julstängt till den 6/1",
           "Vegetariskt: Friterad polenta – äpple & misokräm – svamp – lingon – ruccola – grana padano"
         ],
         "Torsdag": [
-          ": Oxtartar – citronaioli – dragonpicklad fänkål – rostad broccoli – rostade pumpakärnor – dill",
+          "Julstängt till den 6/1",
           "Vegetariskt: Friterad polenta – äpple & misokräm – svamp – lingon – ruccola – grana padano"
         ],
         "Fredag": [
-          ": Ryggbiff – lök x3 – steksky – saltgurka – rostad potatis",
+          "Julstängt till den 6/1",
           "Vegetariskt: Friterad polenta – äpple & misokräm – svamp – lingon – ruccola – grana padano"
         ]
       },
       "en": {
         "Måndag": [
-          "Pork ribs with julmust & ginger glaze",
-          "Vegetarian: Fried polenta with apple & miso cream"
+          "Braised chuck beef with chili mayo & roasted parsnip",
+          "Vegetariskt: Fried polenta with apple & miso cream"
         ],
         "Tisdag": [
-          "Veal stew in dill sauce with boiled potatoes",
-          "Vegetarian: Fried polenta with apple & miso cream"
+          "Beef tartar with dijonaise & crispy onions",
+          "Vegetariskt: Fried polenta with apple & miso cream"
         ],
         "Onsdag": [
-          "Slow-baked beef chuck with béarnaise mayo & roasted cauliflower",
-          "Vegetarian: Fried polenta with apple & miso cream"
+          "Julstängt till den 6/1",
+          "Vegetariskt: Fried polenta with apple & miso cream"
         ],
         "Torsdag": [
-          "Beef tartare with lemon aioli & fennel",
-          "Vegetarian: Fried polenta with apple & miso cream"
+          "Julstängt till den 6/1",
+          "Vegetariskt: Fried polenta with apple & miso cream"
         ],
         "Fredag": [
-          "Sirloin steak with onions, pan juices & salt cucumber",
-          "Vegetarian: Fried polenta with apple & miso cream"
+          "Julstängt till den 6/1",
+          "Vegetariskt: Fried polenta with apple & miso cream"
         ]
       },
       "en_full": {
         "Måndag": [
-          ": Baby back ribs – julmust & ginger glaze – roasted potatoes – aioli – pickled cabbage – kale",
-          "Vegetarian: Deep-fried polenta – apple & miso cream – mushrooms – lingonberries – arugula – Grana Padano"
+          "Braised chuck beef – yellow chili mayo – roasted onion – pickles – roasted parsnip – jus – boiled potato",
+          "Vegetarian: Fried polenta – apple & miso cream – mushroom – lingonberries – arugula – grana padano"
         ],
         "Tisdag": [
-          ": Veal stew with dill – boiled potatoes – roasted carrot – pickles – roasted onion – dill",
-          "Vegetarian: Deep-fried polenta – apple & miso cream – mushrooms – lingonberries – arugula – Grana Padano"
+          "Steak tartare – Ox tartar – dijonaise – crispy onion – roasted yellow beet – cornichons – herbs",
+          "Vegetarian: Fried polenta – apple & miso cream – mushroom – lingonberries – arugula – grana padano"
         ],
         "Onsdag": [
-          ": Overnight-baked chuck roll – bearnaise mayonnaise – roasted cauliflower – potatoes – gravy – pickles – dill",
-          "Vegetarian: Deep-fried polenta – apple & miso cream – mushrooms – lingonberries – arugula – Grana Padano"
+          "Closed for Christmas until Jan 6",
+          "Vegetarian: Fried polenta – apple & miso cream – mushroom – lingonberries – arugula – grana padano"
         ],
         "Torsdag": [
-          ": Beef tartare – lemon aioli – tarragon-pickled fennel – roasted broccoli – roasted pumpkin seeds – dill",
-          "Vegetarian: Deep-fried polenta – apple & miso cream – mushrooms – lingonberries – arugula – Grana Padano"
+          "Closed for Christmas until Jan 6",
+          "Vegetarian: Fried polenta – apple & miso cream – mushroom – lingonberries – arugula – grana padano"
         ],
         "Fredag": [
-          ": Sirloin – onion x3 – pan gravy – pickles – roasted potatoes",
-          "Vegetarian: Deep-fried polenta – apple & miso cream – mushrooms – lingonberries – arugula – Grana Padano"
+          "Closed for Christmas until Jan 6",
+          "Vegetarian: Fried polenta – apple & miso cream – mushroom – lingonberries – arugula – grana padano"
         ]
       }
     },
@@ -439,140 +245,42 @@
       "name": "Troppo",
       "url": "https://www.troppo.se/lunch",
       "menus": {
-        "Måndag": [
-          "Giew Gai Nan - Chicken Dumpling Soup",
-          "Vegetariskt: Giew Hed Nan - Mushroom Dumpling Soup"
-        ],
-        "Tisdag": [
-          "Giew Gai Nan - Chicken Dumpling Soup",
-          "Vegetariskt: Giew Hed Nan - Mushroom Dumpling Soup"
-        ],
-        "Onsdag": [
-          "Giew Gai Nan - Chicken Dumpling Soup",
-          "Vegetariskt: Giew Hed Nan - Mushroom Dumpling Soup"
-        ],
-        "Torsdag": [
-          "Giew Gai Nan - Chicken Dumpling Soup",
-          "Vegetariskt: Giew Hed Nan - Mushroom Dumpling Soup"
-        ],
-        "Fredag": [
-          "Giew Gai Nan - Chicken Dumpling Soup",
-          "Vegetariskt: Giew Hed Nan - Mushroom Dumpling Soup"
-        ]
+        "Måndag": [],
+        "Tisdag": [],
+        "Onsdag": [],
+        "Torsdag": [],
+        "Fredag": []
       },
-      "weekly": true,
-      "en": {
-        "Måndag": [
-          "Giew Gai Nan chicken dumpling soup",
-          "Vegetarian: Giew Hed Nan mushroom dumpling soup"
-        ],
-        "Tisdag": [
-          "Giew Gai Nan chicken dumpling soup",
-          "Vegetarian: Giew Hed Nan mushroom dumpling soup"
-        ],
-        "Onsdag": [
-          "Giew Gai Nan chicken dumpling soup",
-          "Vegetarian: Giew Hed Nan mushroom dumpling soup"
-        ],
-        "Torsdag": [
-          "Giew Gai Nan chicken dumpling soup",
-          "Vegetarian: Giew Hed Nan mushroom dumpling soup"
-        ],
-        "Fredag": [
-          "Giew Gai Nan chicken dumpling soup",
-          "Vegetarian: Giew Hed Nan mushroom dumpling soup"
-        ]
-      },
-      "en_full": {
-        "Måndag": [
-          "Giew Gai Nan - Chicken Dumpling Soup",
-          "Vegetarian: Giew Hed Nan - Mushroom Dumpling Soup"
-        ],
-        "Tisdag": [
-          "Giew Gai Nan - Chicken Dumpling Soup",
-          "Vegetarian: Giew Hed Nan - Mushroom Dumpling Soup"
-        ],
-        "Onsdag": [
-          "Giew Gai Nan - Chicken Dumpling Soup",
-          "Vegetarian: Giew Hed Nan - Mushroom Dumpling Soup"
-        ],
-        "Torsdag": [
-          "Giew Gai Nan - Chicken Dumpling Soup",
-          "Vegetarian: Giew Hed Nan - Mushroom Dumpling Soup"
-        ],
-        "Fredag": [
-          "Giew Gai Nan - Chicken Dumpling Soup",
-          "Vegetarian: Giew Hed Nan - Mushroom Dumpling Soup"
-        ]
-      }
+      "weekly": true
     },
     {
       "name": "Matstudio Kungsmarken",
       "url": "https://www.matstudiokungsmarken.se/lunch/",
       "menus": {
         "Måndag": [
-          "Stekt rimmat sidfläsk med löksås, rårörda lingon och persilja",
-          "Vegetariskt: Senapsgriljerad kålrot med rödkål, rostad potatis och äpple samt skånsk senapssås"
+          "Sista lunchen för i år serverar vi en jul inspirerad buffé 149kr Observera att vi inte serverar a la carte denna dag"
         ],
         "Tisdag": [
-          "Halstrad regnbåge med sandefjordsås, smörbakad blomkål och picklade senapsfrö",
-          "Vegetariskt: Senapsgriljerad kålrot med rödkål, rostad potatis och äpple samt skånsk senapssås"
+          "Endast avhämtning för julmat Onsdag-Söndag Stängt"
         ],
-        "Onsdag": [
-          "Kycklingbröst från Knäred med dijon, dragonoch krispig bacon samt rostad broccoli",
-          "Vegetariskt: Senapsgriljerad kålrot med rödkål, rostad potatis och äpple samt skånsk senapssås"
-        ],
-        "Torsdag": [
-          "Viltfärsbiff med enbärsrostade rotfrukter, gräddsås och krispig lök",
-          "Vegetariskt: Senapsgriljerad kålrot med rödkål, rostad potatis och äpple samt skånsk senapssås"
-        ],
-        "Fredag": [
-          "Nattbakad och ingefärsglacerad fläsksida med rödkål, rostad potatis, äpple och grönkål",
-          "Vegetariskt: Senapsgriljerad kålrot med rödkål, rostad potatis och äpple samt skånsk senapssås"
-        ]
+        "Onsdag": [],
+        "Torsdag": [],
+        "Fredag": []
       },
       "en": {
         "Måndag": [
-          "Fried cured pork belly with onion sauce & lingonberries",
-          "Vegetarian: Mustard-glazed rutabaga with red cabbage & apple"
+          "Sista lunchen för i år serverar vi en jul inspirerad buffé 149kr Observera att vi inte serverar a la carte denna dag"
         ],
         "Tisdag": [
-          "Pan-seared rainbow trout with Sandefjord sauce & cauliflower",
-          "Vegetarian: Mustard-glazed rutabaga with red cabbage & apple"
-        ],
-        "Onsdag": [
-          "Knäred chicken breast with dijon, tarragon & bacon",
-          "Vegetarian: Mustard-glazed rutabaga with red cabbage & apple"
-        ],
-        "Torsdag": [
-          "Game mince patty with juniper root vegetables & cream sauce",
-          "Vegetarian: Mustard-glazed rutabaga with red cabbage & apple"
-        ],
-        "Fredag": [
-          "Slow-baked ginger-glazed pork side with red cabbage & apple",
-          "Vegetarian: Mustard-glazed rutabaga with red cabbage & apple"
+          "Endast avhämtning för julmat Onsdag-Söndag Stängt"
         ]
       },
       "en_full": {
         "Måndag": [
-          "Fried cured pork belly with onion sauce, sugared lingonberries and parsley",
-          "Vegetarian: Mustard-glazed rutabaga with red cabbage, roasted potatoes and apple, and Scanian mustard sauce"
+          "For the last lunch of the year we are serving a Christmas inspired buffet 149kr Please note that we do not serve a la carte this day"
         ],
         "Tisdag": [
-          "Seared rainbow trout with Sandefjord sauce, butter-baked cauliflower and pickled mustard seeds",
-          "Vegetarian: Mustard-glazed rutabaga with red cabbage, roasted potatoes and apple, and Scanian mustard sauce"
-        ],
-        "Onsdag": [
-          "Chicken breast from Knäred with Dijon, tarragon and crispy bacon, and roasted broccoli",
-          "Vegetarian: Mustard-glazed rutabaga with red cabbage, roasted potatoes and apple, and Scanian mustard sauce"
-        ],
-        "Torsdag": [
-          "Game mince patty with juniper-roasted root vegetables, cream sauce and crispy onion",
-          "Vegetarian: Mustard-glazed rutabaga with red cabbage, roasted potatoes and apple, and Scanian mustard sauce"
-        ],
-        "Fredag": [
-          "Overnight-baked and ginger-glazed pork belly with red cabbage, roasted potatoes, apple and kale",
-          "Vegetarian: Mustard-glazed rutabaga with red cabbage, roasted potatoes and apple, and Scanian mustard sauce"
+          "Takeaway only for Christmas food Wednesday-Sunday Closed"
         ]
       }
     },
@@ -581,83 +289,54 @@
       "url": "https://www.matochharmoni.se/#dagens",
       "menus": {
         "Måndag": [
-          "Chicken a la King med ris",
-          "Kålpudding, skysås, stekt potatis, lingonsylt",
-          "Penne, ostsås, rostad broccoli"
+          "Örtstekt kycklingfilé, klyftpotatis, bearnaisesås, rödvinssås",
+          "Vegobiff, klyftpotatis, bearnaisesås"
         ],
         "Tisdag": [
-          "Fransk fiskgratäng, brynt smör, potatismos",
-          "Kålpudding, skysås, stekt potatis, lingonsylt",
-          "Zucchinibiff, brynt smör, potatismos"
+          "Pytt Bellman, äggula, rödbetor",
+          "Ostfylld tortellini, svampsås"
         ],
         "Onsdag": [
-          "Köttfärslimpa, bacon, gräddsås, stekt potatis, lingon, gurka",
-          "Kålpudding, skysås, stekt potatis, lingonsylt",
-          "Vegofärsbiff, stekt potatis, lingon, gurka"
+          "Köttfärsgryta, ris, örtfraiche",
+          "Vegetarisk gryta, ris, örtfraiche"
         ],
         "Torsdag": [
-          "Strimlad biff, grönsaker, sesam, basmatiris",
-          "Stekt fläsk, löksås, kokt potatis",
-          "Stekt ris, grönsaker, sesam"
+          "God jul och gott nytt år!"
         ],
-        "Fredag": [
-          "Fläskschnitzel, jalapeñosmör, rödvinssås, stekt potatis, gröna ärtor",
-          "Stekt fläsk, löksås, kokt potatis",
-          "Vegoschnitzel, jalapeñosmör, stekt potatis, gröna ärtor"
-        ]
+        "Fredag": []
       },
       "en": {
         "Måndag": [
-          "Chicken à la King with rice",
-          "Swedish cabbage pudding with gravy & fried potatoes",
-          "Penne with cheese sauce & roasted broccoli"
+          "Herb-fried chicken fillet with wedge potatoes & béarnaise",
+          "Veggie burger with wedge potatoes & béarnaise"
         ],
         "Tisdag": [
-          "French fish gratin with browned butter & mash",
-          "Swedish cabbage pudding with gravy & fried potatoes",
-          "Zucchini patty with browned butter & mash"
+          "Pytt Bellman with egg yolk & beets",
+          "Cheese-filled tortellini with mushroom sauce"
         ],
         "Onsdag": [
-          "Meatloaf with bacon, cream sauce & fried potatoes",
-          "Swedish cabbage pudding with gravy & fried potatoes",
-          "Vegetarian patty with fried potatoes & lingonberries"
+          "Minced meat stew with rice & herb crème fraîche",
+          "Vegetarian stew with rice & herb crème fraîche"
         ],
         "Torsdag": [
-          "Shredded beef with vegetables, sesame & basmati rice",
-          "Fried pork belly with onion sauce & potatoes",
-          "Fried rice with vegetables & sesame"
-        ],
-        "Fredag": [
-          "Pork schnitzel with jalapeño butter & fried potatoes",
-          "Fried pork belly with onion sauce & potatoes",
-          "Veggie schnitzel with jalapeño butter & fried potatoes"
+          "God jul och gott nytt år!"
         ]
       },
       "en_full": {
         "Måndag": [
-          "Chicken à la King with rice",
-          "Kålpudding (cabbage roll casserole), gravy, fried potatoes, lingonberry jam",
-          "Penne, cheese sauce, roasted broccoli"
+          "Herb-roasted chicken fillet, wedge potatoes, béarnaise sauce, red wine sauce",
+          "Veggie patty, wedge potatoes, béarnaise sauce"
         ],
         "Tisdag": [
-          "French fish gratin, browned butter, mashed potatoes",
-          "Kålpudding (cabbage roll casserole), gravy, fried potatoes, lingonberry jam",
-          "Zucchini patty, browned butter, mashed potatoes"
+          "Pytt Bellman (hash with beef, potatoes and onion), egg yolk, beetroot",
+          "Cheese-filled tortellini, mushroom sauce"
         ],
         "Onsdag": [
-          "Meatloaf, bacon, cream sauce, fried potatoes, lingonberries, cucumber",
-          "Kålpudding (cabbage roll casserole), gravy, fried potatoes, lingonberry jam",
-          "Vegetarian mince patty, fried potatoes, lingonberries, cucumber"
+          "Minced meat stew, rice, herb crème fraîche",
+          "Vegetarian stew, rice, herb crème fraîche"
         ],
         "Torsdag": [
-          "Shredded beef, vegetables, sesame, basmati rice",
-          "Fried pork belly, onion sauce, boiled potatoes",
-          "Fried rice, vegetables, sesame"
-        ],
-        "Fredag": [
-          "Pork schnitzel, jalapeño butter, red wine sauce, fried potatoes, green peas",
-          "Fried pork belly, onion sauce, boiled potatoes",
-          "Vegetarian schnitzel, jalapeño butter, fried potatoes, green peas"
+          "God jul och gott nytt år!"
         ]
       }
     },
@@ -666,98 +345,98 @@
       "url": "https://www.linneabasilika.se/lund-brunnshog/",
       "menus": {
         "Måndag": [
-          "Kycklingfilé med ananas och blomkål i krämig thai gul curry",
-          "Wokad fläskfilé med stark thai basilika",
-          "Wokad kycklingfilé med egenrostade cashewnötter och grönsaker",
+          "Kycklingfilé med zucchini i het thai grön curry",
+          "Wokad grovmalen blandfärs med stark thai basilika",
+          "Wokad kycklingfilé med ingefära och grönsaker",
           "Grillade hot wings asian style"
         ],
         "Tisdag": [
-          "Kycklingfilé med brytbönor i panang curry",
+          "Kycklingfilé med aubergine i kryddig thai röd curry",
           "Wokad ryggbiff med champinjoner och bambuskott",
-          "Vitlöksmarinerad kycklingfilé med grovmalen svartpeppar, koriander och thai basilika",
+          "Wokad kycklingfilé med egenrostade cashewnötter och grönsaker",
           "Grillad kycklinginnerfilé på spett med hemlagad jordnötssås"
         ],
         "Onsdag": [
-          "Kycklingfilé med zucchini i het thai grön curry",
-          "Krispig fläskfilé med ananas i hemlagad sweet chilisås",
-          "Wokad grovmalen kycklingfärs med stark thai basilika",
+          "Kycklingfilé med ananas och blomkål i krämig thai gul curry",
+          "Wokad fläskfilé med champinjoner och bambuskott",
+          "Vitlöksmarinerad kycklingfilé med grovmalen svartpeppar, koriander och thai basilika",
           "Egenrullade vårrullar med blandfärs, vermicelli, black fungus svamp och örter"
         ],
         "Torsdag": [
-          "Kycklingfilé med aubergine i kryddig thai röd curry",
-          "Wokad ryggbiff med stark thai basilika",
-          "Wokad kycklingfilé med ananas i hemlagad sötsursås",
+          "Kycklingfilé med potatis i krämig masaman curry",
+          "Vitlöksmarinerad ryggbiff med grovmalen svartpeppar, koriander och thai basilika",
+          "Wokad kycklingfilé med grönsaker",
           "Grillade hot wings asian style"
         ],
         "Fredag": [
-          "Kycklingfilé med potatis i krämig masaman curry",
-          "Vitlöksmarinerade jätteräkor med grovmalen svartpeppar, koriander och thai basilika",
-          "Wokad kycklingfilé med färsk ingefära och grönsaker",
+          "Kycklingfilé med brytbönor i panang curry",
+          "Wokade jätteräkor med egenrostade cashewnötter och grönsaker",
+          "Wokad kycklingfilé med stark thai basilika",
           "Grillad kycklinginnerfilé på spett med hemlagad jordnötssås"
         ]
       },
       "en": {
         "Måndag": [
-          "Chicken fillet with pineapple & cauliflower in yellow curry",
-          "Wok-fried pork loin with spicy Thai basil",
-          "Wok-fried chicken fillet with cashews & vegetables",
-          "Grilled Asian-style hot wings"
+          "Chicken fillet with zucchini in Thai green curry",
+          "Stir-fried minced meat with Thai basil",
+          "Stir-fried chicken fillet with ginger & vegetables",
+          "Grilled hot wings Asian style"
         ],
         "Tisdag": [
-          "Chicken fillet with green beans in panang curry",
-          "Wok-fried sirloin with mushrooms & bamboo shoots",
-          "Garlic-marinated chicken fillet with black pepper & basil",
-          "Grilled chicken skewers with homemade peanut sauce"
+          "Chicken fillet with eggplant in Thai red curry",
+          "Stir-fried sirloin with mushrooms & bamboo shoots",
+          "Stir-fried chicken fillet with cashews & vegetables",
+          "Grilled chicken skewers with peanut sauce"
         ],
         "Onsdag": [
-          "Chicken fillet with zucchini in green curry",
-          "Crispy pork loin with pineapple in sweet chili sauce",
-          "Wok-fried minced chicken with spicy Thai basil",
-          "Homemade spring rolls with minced meat & herbs"
+          "Chicken fillet with pineapple & cauliflower in Thai yellow curry",
+          "Stir-fried pork tenderloin with mushrooms & bamboo shoots",
+          "Garlic-marinated chicken fillet with black pepper & Thai basil",
+          "Spring rolls with minced meat & herbs"
         ],
         "Torsdag": [
-          "Chicken fillet with eggplant in red curry",
-          "Wok-fried sirloin with spicy Thai basil",
-          "Wok-fried chicken fillet with pineapple in sweet & sour sauce",
-          "Grilled Asian-style hot wings"
+          "Chicken fillet with potatoes in Massaman curry",
+          "Garlic-marinated sirloin with black pepper & Thai basil",
+          "Stir-fried chicken fillet with vegetables",
+          "Grilled hot wings Asian style"
         ],
         "Fredag": [
-          "Chicken fillet with potatoes in massaman curry",
-          "Garlic-marinated giant prawns with black pepper & basil",
-          "Wok-fried chicken fillet with fresh ginger & vegetables",
-          "Grilled chicken skewers with homemade peanut sauce"
+          "Chicken fillet with green beans in Panang curry",
+          "Stir-fried king prawns with cashews & vegetables",
+          "Stir-fried chicken fillet with Thai basil",
+          "Grilled chicken skewers with peanut sauce"
         ]
       },
       "en_full": {
         "Måndag": [
-          "Chicken fillet with pineapple and cauliflower in creamy Thai yellow curry",
-          "Wok-fried pork tenderloin with hot Thai basil",
-          "Wok-fried chicken fillet with house-roasted cashew nuts and vegetables",
+          "Chicken fillet with zucchini in spicy Thai green curry",
+          "Stir-fried coarsely minced mixed-mince with spicy Thai basil",
+          "Stir-fried chicken fillet with ginger and vegetables",
           "Grilled hot wings Asian style"
         ],
         "Tisdag": [
-          "Chicken fillet with green beans in Panang curry",
-          "Wok-fried sirloin with button mushrooms and bamboo shoots",
-          "Garlic-marinated chicken fillet with coarse black pepper, cilantro and Thai basil",
-          "Grilled chicken tenderloin skewers with homemade peanut sauce"
+          "Chicken fillet with eggplant in spicy Thai red curry",
+          "Stir-fried sirloin with mushrooms and bamboo shoots",
+          "Stir-fried chicken fillet with house-roasted cashews and vegetables",
+          "Grilled inner chicken fillet on skewer with homemade peanut sauce"
         ],
         "Onsdag": [
-          "Chicken fillet with zucchini in hot Thai green curry",
-          "Crispy pork tenderloin with pineapple in homemade sweet chili sauce",
-          "Wok-fried coarse minced chicken with hot Thai basil",
-          "House-rolled spring rolls with mixed mince, vermicelli, black fungus mushrooms and herbs"
+          "Chicken fillet with pineapple and cauliflower in creamy Thai yellow curry",
+          "Stir-fried pork tenderloin with mushrooms and bamboo shoots",
+          "Garlic-marinated chicken fillet with coarsely ground black pepper, coriander and Thai basil",
+          "Home-rolled spring rolls with mixed-mince, vermicelli, black fungus mushroom and herbs"
         ],
         "Torsdag": [
-          "Chicken fillet with eggplant in spicy Thai red curry",
-          "Wok-fried sirloin with hot Thai basil",
-          "Wok-fried chicken fillet with pineapple in homemade sweet and sour sauce",
+          "Chicken fillet with potatoes in creamy Massaman curry",
+          "Garlic-marinated sirloin with coarsely ground black pepper, coriander and Thai basil",
+          "Stir-fried chicken fillet with vegetables",
           "Grilled hot wings Asian style"
         ],
         "Fredag": [
-          "Chicken fillet with potatoes in creamy Massaman curry",
-          "Garlic-marinated king prawns with coarse black pepper, cilantro and Thai basil",
-          "Wok-fried chicken fillet with fresh ginger and vegetables",
-          "Grilled chicken tenderloin skewers with homemade peanut sauce"
+          "Chicken fillet with green beans in panang curry",
+          "Stir-fried giant prawns with house-roasted cashews and vegetables",
+          "Stir-fried chicken fillet with spicy Thai basil",
+          "Grilled inner chicken fillet on skewer with homemade peanut sauce"
         ]
       }
     },
@@ -765,76 +444,11 @@
       "name": "Bryggan",
       "url": "https://mersmak.me/vara-stallen/bryggan/",
       "menus": {
-        "Måndag": [
-          "Mungbönbits med rödbetshummus, picklad kål, kikärtor, quinoa & hasselnötter",
-          "Örtbakad skinkstek med fänkålsrostad spetskål, tomat-olivsky & rostad potatis"
-        ],
-        "Tisdag": [
-          "Nudelsallad med rostad broccoli, ingefärayoghurt, jordnötter, sojamarinerat ägg & böngroddar",
-          "Stekt kycklingfilé med rödvinssky, syltlök, bacon, svamp, persilja & potatisstomp"
-        ],
-        "Onsdag": [
-          "Spicy vegetarisk gryta med kokt ris, myntayoghurt, libabröd och rostade nötter",
-          "Stekt fläskfilé med pepparsås, bakad tomat, picklad rödlök och rostad potatis"
-        ],
-        "Torsdag": [
-          "Ostgratinerad soja-bönbiff med tomat-fänkål-saffransbuljong, potatis-selleristomp pumpafrön och aioli",
-          "Rimmad fläskbog med pepparrotssås, persiljemarinerade rotfrukter och kokt potatis"
-        ],
-        "Fredag": [
-          "Vegetarisk moussaka med tomatsås, spetskålsallad och rostade frön",
-          "Sprödbakad kolja med remoulade, gröna ärtor, dill och kokt potatis",
-          "Så har vi då till slut nått vägs ände 2026. Ännu en hösttermin är till ända och det har blivit dags för många av oss att göra något annat för en liten stund. Stort tack till alla våra trogna gäster. Det är på riktigt NI som gör vår dag, varje dag. Så ta hand om er i julstöket så ses vi igen den 7.e januari 2027.",
-          "God helg och gott slut!! / Bryggan-gänget"
-        ]
-      },
-      "en": {
-        "Måndag": [
-          "Mung bean bites with beetroot hummus, quinoa & hazelnuts",
-          "Herb-baked pork loin with fennel-roasted cabbage & potato"
-        ],
-        "Tisdag": [
-          "Noodle salad with roasted broccoli, ginger yogurt & peanuts",
-          "Fried chicken fillet with red wine gravy, bacon & mushrooms"
-        ],
-        "Onsdag": [
-          "Spicy vegetarian stew with rice, mint yogurt & flatbread",
-          "Fried pork loin with pepper sauce, baked tomato & potatoes"
-        ],
-        "Torsdag": [
-          "Cheese-gratinated soy bean patty with saffron broth & aioli",
-          "Cured pork shoulder with horseradish sauce & root vegetables"
-        ],
-        "Fredag": [
-          "Vegetarian moussaka with tomato sauce & cabbage salad",
-          "Crispy-baked haddock with remoulade, green peas & dill",
-          "Thank you to all our loyal guests, have a great holiday!",
-          "Happy weekend and happy new year!"
-        ]
-      },
-      "en_full": {
-        "Måndag": [
-          "Mung bean bites with beetroot hummus, pickled cabbage, chickpeas, quinoa & hazelnuts",
-          "Herb-baked roast ham with fennel-roasted pointed cabbage, tomato-olive gravy & roasted potatoes"
-        ],
-        "Tisdag": [
-          "Noodle salad with roasted broccoli, ginger yogurt, peanuts, soy-marinated egg & bean sprouts",
-          "Fried chicken fillet with red wine gravy, pearl onions, bacon, mushrooms, parsley & crushed potatoes"
-        ],
-        "Onsdag": [
-          "Spicy vegetarian stew with boiled rice, mint yogurt, Liba bread and roasted nuts",
-          "Fried pork tenderloin with pepper sauce, baked tomato, pickled red onion and roasted potatoes"
-        ],
-        "Torsdag": [
-          "Cheese-gratinated soy-bean patty with tomato, fennel and saffron broth, potato and celeriac mash, pumpkin seeds and aioli",
-          "Cured pork shoulder with horseradish sauce, parsley-marinated root vegetables and boiled potatoes"
-        ],
-        "Fredag": [
-          "Vegetarian moussaka with tomato sauce, pointed cabbage salad and roasted seeds",
-          "Crispy baked haddock with remoulade, green peas, dill and boiled potatoes",
-          "So we have finally reached the end of the road for 2026. Another autumn term has come to an end and it is time for many of us to do something else for a little while. A big thank you to all our loyal guests. It is truly YOU who make our day, every day. So take care of yourselves during the holiday preparations and we will see you again on January 7, 2027.",
-          "Happy holidays and a happy end to the year!! / The Bryggan crew"
-        ]
+        "Måndag": [],
+        "Tisdag": [],
+        "Onsdag": [],
+        "Torsdag": [],
+        "Fredag": []
       }
     },
     {
@@ -842,104 +456,49 @@
       "url": "https://restauranginspira.se/#lunch",
       "menus": {
         "Måndag": [
-          "Vegetariskt: Tortellini & citronsås – bakad kål & rostade frö",
-          "Kycklingbröst – Linsragu med fläsk, potatispuré & blomkål",
-          "Dumplings & buljong – sojamarinerat ägg, kinakål, morot & groddar",
-          "Italiensk kycklinggryta – saffransris & pesto"
+          "Vegetariskt: bakad rotselleri & belugalinser – potatis & selleripuré, picklad silverlök",
+          "Inspiras Gulash – potatispuré, saltgurka, gräddfil & persilja",
+          "Massaman curry – kyckling, potatis, jordnötter, jasminris & koriander"
         ],
         "Tisdag": [
-          "Vegetariskt: Pineapple Thai tofu – jasminris, groddar & koriander",
-          "Dillbakad lax – bakad morot, kokt potatis & hollandaise",
-          "Dumplings & buljong – sojamarinerat ägg, kinakål, morot & groddar",
-          "Kalvfärsbiff ”tonnato” – tonfisksås, rostad potatis, kapris, citron & ruccola"
+          "Vegetariskt: Shakshuka – liba & hummus",
+          "Vitlöksrostad Scampi & Tagliatelle – skaldjurssås, tomat & Ruccola",
+          "Birria taco – ris, tortilla, pico de gallo & avokadocrème"
         ],
-        "Onsdag": [
-          "Vegetariskt: Ost- & grönkålspaj – kornrissallad & apelsincrème",
-          "Kålpudding – gräddsås, lingon & spetskålsallad",
-          "Vindaloo på fläsk – basmatiris, bakad morot & myntayoghurt",
-          "Kalvfärsbiff ”tonnato” – tonfisksås, rostad potatis, kapris, citron & ruccola"
-        ],
-        "Torsdag": [
-          "Vegetariskt: Pannoumi stroganoff – svamp, paprika, ris, saltgurka & gräddfil",
-          "Apelsin- & stjärnanisbräserad högrev – potatismos & krispig grönkål",
-          "Vindaloo på fläsk – basmatiris, bakad morot & myntayoghurt",
-          "Egg fried rice – chorizo, kyckling, räkchips & currymayo"
-        ],
-        "Fredag": [
-          "Vegetariskt: Okonomiyaki – misobakad blomkål, gari, sesam & koriander",
-          "Senapsglaserad grissida – rödkål, sky, stekt kulpotatis & äppelkompott",
-          "Massaman curry – kyckling, potatis, jordnötter, jasminris & koriander",
-          "Egg fried rice – chorizo, kyckling, räkchips & currymayo"
-        ]
+        "Onsdag": [],
+        "Torsdag": [],
+        "Fredag": []
       },
       "en": {
         "Måndag": [
-          "Vegetarian: Tortellini & lemon sauce with cabbage & seeds",
-          "Chicken breast with lentil ragout, potato puree & cauliflower",
-          "Dumplings & broth with soy-marinated egg & cabbage",
-          "Italian chicken stew with saffron rice & pesto"
+          "Vegetariskt: Baked celeriac & beluga lentils with potato purée",
+          "Goulash with potato purée, pickles & sour cream",
+          "Massaman chicken curry with potatoes, peanuts & jasmine rice"
         ],
         "Tisdag": [
-          "Vegetarian: Pineapple Thai tofu with jasmine rice & sprouts",
-          "Dill-baked salmon with baked carrot, potatoes & hollandaise",
-          "Dumplings & broth with soy-marinated egg & cabbage",
-          "Veal patty \"tonnato\" with tuna sauce, potatoes & capers"
-        ],
-        "Onsdag": [
-          "Vegetarian: Cheese & kale pie with grain salad & orange cream",
-          "Cabbage pudding with cream sauce, lingonberries & cabbage salad",
-          "Pork vindaloo with basmati rice, baked carrot & mint yogurt",
-          "Veal patty \"tonnato\" with tuna sauce, potatoes & capers"
-        ],
-        "Torsdag": [
-          "Vegetarian: Pannoumi stroganoff with mushrooms, rice & pickles",
-          "Orange & star anise-braised beef with mashed potatoes & kale",
-          "Pork vindaloo with basmati rice, baked carrot & mint yogurt",
-          "Egg fried rice with chorizo, chicken, shrimp chips & curry mayo"
-        ],
-        "Fredag": [
-          "Vegetarian: Okonomiyaki with miso cauliflower, gari & sesame",
-          "Mustard-glazed pork side with red cabbage & roasted potatoes",
-          "Massaman curry with chicken, potatoes, peanuts & jasmine rice",
-          "Egg fried rice with chorizo, chicken, shrimp chips & curry mayo"
+          "Vegetariskt: Shakshuka with flatbread & hummus",
+          "Garlic-roasted scampi & tagliatelle with shellfish sauce",
+          "Birria taco with rice, tortilla & avocado cream"
         ]
       },
       "en_full": {
         "Måndag": [
-          "Vegetarian: Tortellini & lemon sauce – baked cabbage & roasted seeds",
-          "Chicken breast – Lentil ragout with pork, potato purée & cauliflower",
-          "Dumplings & broth – soy-marinated egg, Chinese cabbage, carrot & sprouts",
-          "Italian chicken stew – saffron rice & pesto"
+          "Vegetarian: baked celeriac & beluga lentils – potato & celeriac purée, pickled silver onion",
+          "Inspira's Goulash – potato purée, dill pickle, sour cream & parsley",
+          "Massaman curry – chicken, potato, peanuts, jasmine rice & coriander"
         ],
         "Tisdag": [
-          "Vegetarian: Pineapple Thai tofu – jasmine rice, sprouts & cilantro",
-          "Dill-baked salmon – baked carrot, boiled potatoes & hollandaise",
-          "Dumplings & broth – soy-marinated egg, Chinese cabbage, carrot & sprouts",
-          "Veal mince patty ”tonnato” – tuna sauce, roasted potatoes, capers, lemon & arugula"
-        ],
-        "Onsdag": [
-          "Vegetarian: Cheese & kale pie – barley salad & orange cream",
-          "Kålpudding (cabbage casserole) – cream sauce, lingonberries & pointed cabbage salad",
-          "Pork vindaloo – basmati rice, baked carrot & mint yogurt",
-          "Veal mince patty ”tonnato” – tuna sauce, roasted potatoes, capers, lemon & arugula"
-        ],
-        "Torsdag": [
-          "Vegetarian: Pannoumi stroganoff – mushrooms, bell pepper, rice, pickles & sour cream",
-          "Orange- & star anise-braised chuck roll – mashed potatoes & crispy kale",
-          "Pork vindaloo – basmati rice, baked carrot & mint yogurt",
-          "Egg fried rice – chorizo, chicken, shrimp chips & curry mayo"
-        ],
-        "Fredag": [
-          "Vegetarian: Okonomiyaki – miso-baked cauliflower, gari, sesame & cilantro",
-          "Mustard-glazed pork belly – red cabbage, gravy, fried Parisienne potatoes & apple compote",
-          "Massaman curry – chicken, potatoes, peanuts, jasmine rice & cilantro",
-          "Egg fried rice – chorizo, chicken, shrimp chips & curry mayo"
+          "Vegetarian: Shakshuka – liba bread & hummus",
+          "Garlic-roasted Scampi & Tagliatelle – shellfish sauce, tomato & Arugula",
+          "Birria taco – rice, tortilla, pico de gallo & avocado crème"
         ]
       }
     }
   ],
   "errors": [
-    "Smaka på Kina: HTTPSConnectionPool(host='www.smakapakina.se', port=443): Max retries exceeded with url: /meny (Caused by NameResolutionError(\"HTTPSConnection(host='www.smakapakina.se', port=443): Failed to resolve 'www.smakapakina.se' ([Errno -2] Name or service not known)\")) (kept previous)",
-    "Troppo: parser found 0 dishes — menu read by Gemini instead, fix the parser"
+    "Smaka på Kina: HTTPSConnectionPool(host='www.smakapakina.se', port=443): Max retries exceeded with url: /meny (Caused by NameResolutionError(\"HTTPSConnection(host='www.smakapakina.se', port=443): Failed to resolve 'www.smakapakina.se' ([Errno -2] Name or service not known)\"))",
+    "Troppo: parser found 0 dishes — menu read by Gemini instead, fix the parser",
+    "Troppo: sidan visar vecka 51, väntar på vecka 52",
+    "Bryggan: sidan visar vecka 51, väntar på vecka 52"
   ]
 }
