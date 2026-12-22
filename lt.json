@@ -8,7 +8,7 @@
     "2026-12-24",
     "2026-12-25"
   ],
-  "generated": "2026-12-22T09:40:07+00:00",
+  "generated": "2026-12-22T09:49:41+00:00",
   "restaurants": [
     {
       "name": "Bricks Eatery",
@@ -247,68 +247,68 @@
       "menus": {
         "Måndag": [
           "Paneang & Rooster Patties",
-          "Vegetariskt: Paneang Citrus Grilled Celeriac"
+          "Vegetariskt: Paneang Citrus Grilled Celeriac (V)"
         ],
         "Tisdag": [
           "Paneang & Rooster Patties",
-          "Vegetariskt: Paneang Citrus Grilled Celeriac"
+          "Vegetariskt: Paneang Citrus Grilled Celeriac (V)"
         ],
         "Onsdag": [
           "Paneang & Rooster Patties",
-          "Vegetariskt: Paneang Citrus Grilled Celeriac"
+          "Vegetariskt: Paneang Citrus Grilled Celeriac (V)"
         ],
         "Torsdag": [
           "Paneang & Rooster Patties",
-          "Vegetariskt: Paneang Citrus Grilled Celeriac"
+          "Vegetariskt: Paneang Citrus Grilled Celeriac (V)"
         ],
         "Fredag": [
           "Paneang & Rooster Patties",
-          "Vegetariskt: Paneang Citrus Grilled Celeriac"
+          "Vegetariskt: Paneang Citrus Grilled Celeriac (V)"
         ]
       },
       "weekly": true,
       "en": {
         "Måndag": [
           "Panang curry & rooster patties",
-          "Vegetarian: Panang curry with grilled celeriac"
+          "Vegetarian: Panang citrus-grilled celeriac"
         ],
         "Tisdag": [
           "Panang curry & rooster patties",
-          "Vegetarian: Panang curry with grilled celeriac"
+          "Vegetarian: Panang citrus-grilled celeriac"
         ],
         "Onsdag": [
           "Panang curry & rooster patties",
-          "Vegetarian: Panang curry with grilled celeriac"
+          "Vegetarian: Panang citrus-grilled celeriac"
         ],
         "Torsdag": [
           "Panang curry & rooster patties",
-          "Vegetarian: Panang curry with grilled celeriac"
+          "Vegetarian: Panang citrus-grilled celeriac"
         ],
         "Fredag": [
           "Panang curry & rooster patties",
-          "Vegetarian: Panang curry with grilled celeriac"
+          "Vegetarian: Panang citrus-grilled celeriac"
         ]
       },
       "en_full": {
         "Måndag": [
           "Paneang & Rooster Patties",
-          "Vegetarian: Paneang Citrus Grilled Celeriac"
+          "Vegetarian: Paneang Citrus Grilled Celeriac (V)"
         ],
         "Tisdag": [
           "Paneang & Rooster Patties",
-          "Vegetarian: Paneang Citrus Grilled Celeriac"
+          "Vegetarian: Paneang Citrus Grilled Celeriac (V)"
         ],
         "Onsdag": [
           "Paneang & Rooster Patties",
-          "Vegetarian: Paneang Citrus Grilled Celeriac"
+          "Vegetarian: Paneang Citrus Grilled Celeriac (V)"
         ],
         "Torsdag": [
           "Paneang & Rooster Patties",
-          "Vegetarian: Paneang Citrus Grilled Celeriac"
+          "Vegetarian: Paneang Citrus Grilled Celeriac (V)"
         ],
         "Fredag": [
           "Paneang & Rooster Patties",
-          "Vegetarian: Paneang Citrus Grilled Celeriac"
+          "Vegetarian: Paneang Citrus Grilled Celeriac (V)"
         ]
       }
     },
@@ -555,11 +555,8 @@
     }
   ],
   "errors": [
-    "Bricks Eatery: parsed 0 dishes (Gemini fallback: Gemini found no menu on the page) (kept previous)",
     "Smaka på Kina: HTTPSConnectionPool(host='www.smakapakina.se', port=443): Max retries exceeded with url: /meny (Caused by NameResolutionError(\"HTTPSConnection(host='www.smakapakina.se', port=443): Failed to resolve 'www.smakapakina.se' ([Errno -2] Name or service not known)\"))",
-    "Restaurang Edison: parsed 0 dishes (Gemini fallback: Gemini found no menu on the page) (kept previous)",
     "Troppo: parser found 0 dishes — menu read by Gemini instead, fix the parser",
-    "Bryggan: sidan visar vecka 51, väntar på vecka 52",
-    "Inspira: parsed 0 dishes (Gemini fallback: Gemini found no menu on the page) (kept previous)"
+    "Bryggan: sidan visar vecka 51, väntar på vecka 52"
   ]
 }
