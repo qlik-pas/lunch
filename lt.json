@@ -8,7 +8,7 @@
     "2026-12-24",
     "2026-12-25"
   ],
-  "generated": "2026-12-23T09:36:02+00:00",
+  "generated": "2026-12-23T13:35:37+00:00",
   "restaurants": [
     {
       "name": "Bricks Eatery",
@@ -348,54 +348,46 @@
       "url": "https://www.matochharmoni.se/#dagens",
       "menus": {
         "Måndag": [
-          "Örtstekt kycklingfilé, klyftpotatis, bearnaisesås, rödvinssås",
-          "Vegobiff, klyftpotatis, bearnaisesås"
+          "God Jul och Gott Nytt År",
+          "Tack för det här året. Välkomna åter 7 Januari 2027"
         ],
         "Tisdag": [
-          "Pytt Bellman, äggula, rödbetor",
-          "Ostfylld tortellini, svampsås"
+          "God Jul och Gott Nytt År",
+          "Tack för det här året. Välkomna åter 7 Januari 2027"
         ],
         "Onsdag": [
-          "Köttfärsgryta, ris, örtfraiche",
-          "Vegetarisk gryta, ris, örtfraiche"
+          "God Jul och Gott Nytt År",
+          "Tack för det här året. Välkomna åter 7 Januari 2027"
         ],
         "Torsdag": [
-          "God jul och gott nytt år!"
+          "God Jul och Gott Nytt År",
+          "Tack för det här året. Välkomna åter 7 Januari 2027"
         ],
-        "Fredag": []
+        "Fredag": [
+          "God Jul och Gott Nytt År",
+          "Tack för det här året. Välkomna åter 7 Januari 2027"
+        ]
       },
       "en": {
         "Måndag": [
-          "Herb-fried chicken fillet with wedge potatoes & béarnaise",
-          "Veggie burger with wedge potatoes & béarnaise"
+          "Merry Christmas & Happy New Year",
+          "Thank you for this year. Welcome back January 7 2027"
         ],
         "Tisdag": [
-          "Pytt Bellman with egg yolk & beets",
-          "Cheese-filled tortellini with mushroom sauce"
+          "Merry Christmas & Happy New Year",
+          "Thank you for this year. Welcome back January 7 2027"
         ],
         "Onsdag": [
-          "Minced meat stew with rice & herb crème fraîche",
-          "Vegetarian stew with rice & herb crème fraîche"
+          "Merry Christmas & Happy New Year",
+          "Thank you for this year. Welcome back January 7 2027"
         ],
         "Torsdag": [
-          "God jul och gott nytt år!"
-        ]
-      },
-      "en_full": {
-        "Måndag": [
-          "Herb-roasted chicken fillet, wedge potatoes, béarnaise sauce, red wine sauce",
-          "Veggie patty, wedge potatoes, béarnaise sauce"
+          "Merry Christmas & Happy New Year",
+          "Thank you for this year. Welcome back January 7 2027"
         ],
-        "Tisdag": [
-          "Pytt Bellman (hash with beef, potatoes and onion), egg yolk, beetroot",
-          "Cheese-filled tortellini, mushroom sauce"
-        ],
-        "Onsdag": [
-          "Minced meat stew, rice, herb crème fraîche",
-          "Vegetarian stew, rice, herb crème fraîche"
-        ],
-        "Torsdag": [
-          "God jul och gott nytt år!"
+        "Fredag": [
+          "Merry Christmas & Happy New Year",
+          "Thank you for this year. Welcome back January 7 2027"
         ]
       }
     },
@@ -555,8 +547,11 @@
     }
   ],
   "errors": [
+    "Bricks Eatery: parsed 0 dishes (Gemini fallback: Gemini found no menu on the page) (kept previous)",
     "Smaka på Kina: HTTPSConnectionPool(host='www.smakapakina.se', port=443): Max retries exceeded with url: /meny (Caused by NameResolutionError(\"HTTPSConnection(host='www.smakapakina.se', port=443): Failed to resolve 'www.smakapakina.se' ([Errno -2] Name or service not known)\"))",
+    "Restaurang Edison: parsed 0 dishes (Gemini fallback: Gemini found no menu on the page) (kept previous)",
     "Troppo: parser found 0 dishes — menu read by Gemini instead, fix the parser",
-    "Bryggan: sidan visar vecka 51, väntar på vecka 52"
+    "Bryggan: sidan visar vecka 51, väntar på vecka 52",
+    "Inspira: parsed 0 dishes (Gemini fallback: Gemini found no menu on the page) (kept previous)"
   ]
 }
