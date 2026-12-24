@@ -8,7 +8,7 @@
     "2026-12-24",
     "2026-12-25"
   ],
-  "generated": "2026-12-24T09:35:24+00:00",
+  "generated": "2026-12-24T09:48:49+00:00",
   "restaurants": [
     {
       "name": "Bricks Eatery",
@@ -246,69 +246,69 @@
       "url": "https://www.troppo.se/lunch",
       "menus": {
         "Måndag": [
-          "Paneang & Rooster Patties",
-          "Vegetariskt: Paneang Citrus Grilled Celeriac (V)"
+          "Paneang & Rooster Patties (curry paste made from scratch, rooster patties, orange, lemon, lime, pak choi, kaffir lime, peanuts). Complimentary jasmine rice.",
+          "Vegetariskt: Paneang Citrus Grilled Celeriac (V) (curry paste made from scratch, celeriac, soy protein, orange, lemon, lime, pak choi, kaffir lime, peanuts). Complimentary jasmine rice."
         ],
         "Tisdag": [
-          "Paneang & Rooster Patties",
-          "Vegetariskt: Paneang Citrus Grilled Celeriac (V)"
+          "Paneang & Rooster Patties (curry paste made from scratch, rooster patties, orange, lemon, lime, pak choi, kaffir lime, peanuts). Complimentary jasmine rice.",
+          "Vegetariskt: Paneang Citrus Grilled Celeriac (V) (curry paste made from scratch, celeriac, soy protein, orange, lemon, lime, pak choi, kaffir lime, peanuts). Complimentary jasmine rice."
         ],
         "Onsdag": [
-          "Paneang & Rooster Patties",
-          "Vegetariskt: Paneang Citrus Grilled Celeriac (V)"
+          "Paneang & Rooster Patties (curry paste made from scratch, rooster patties, orange, lemon, lime, pak choi, kaffir lime, peanuts). Complimentary jasmine rice.",
+          "Vegetariskt: Paneang Citrus Grilled Celeriac (V) (curry paste made from scratch, celeriac, soy protein, orange, lemon, lime, pak choi, kaffir lime, peanuts). Complimentary jasmine rice."
         ],
         "Torsdag": [
-          "Paneang & Rooster Patties",
-          "Vegetariskt: Paneang Citrus Grilled Celeriac (V)"
+          "Paneang & Rooster Patties (curry paste made from scratch, rooster patties, orange, lemon, lime, pak choi, kaffir lime, peanuts). Complimentary jasmine rice.",
+          "Vegetariskt: Paneang Citrus Grilled Celeriac (V) (curry paste made from scratch, celeriac, soy protein, orange, lemon, lime, pak choi, kaffir lime, peanuts). Complimentary jasmine rice."
         ],
         "Fredag": [
-          "Paneang & Rooster Patties",
-          "Vegetariskt: Paneang Citrus Grilled Celeriac (V)"
+          "Paneang & Rooster Patties (curry paste made from scratch, rooster patties, orange, lemon, lime, pak choi, kaffir lime, peanuts). Complimentary jasmine rice.",
+          "Vegetariskt: Paneang Citrus Grilled Celeriac (V) (curry paste made from scratch, celeriac, soy protein, orange, lemon, lime, pak choi, kaffir lime, peanuts). Complimentary jasmine rice."
         ]
       },
       "weekly": true,
       "en": {
         "Måndag": [
-          "Paneang & rooster patties",
-          "Vegetarian: Paneang citrus grilled celeriac"
+          "Paneang & rooster patties with peanuts",
+          "Vegetarian: Paneang grilled celeriac with peanuts"
         ],
         "Tisdag": [
-          "Paneang & rooster patties",
-          "Vegetarian: Paneang citrus grilled celeriac"
+          "Paneang & rooster patties with peanuts",
+          "Vegetarian: Paneang grilled celeriac with peanuts"
         ],
         "Onsdag": [
-          "Paneang & rooster patties",
-          "Vegetarian: Paneang citrus grilled celeriac"
+          "Paneang & rooster patties with peanuts",
+          "Vegetarian: Paneang grilled celeriac with peanuts"
         ],
         "Torsdag": [
-          "Paneang & rooster patties",
-          "Vegetarian: Paneang citrus grilled celeriac"
+          "Paneang & rooster patties with peanuts",
+          "Vegetarian: Paneang grilled celeriac with peanuts"
         ],
         "Fredag": [
-          "Paneang & rooster patties",
-          "Vegetarian: Paneang citrus grilled celeriac"
+          "Paneang & rooster patties with peanuts",
+          "Vegetarian: Paneang grilled celeriac with peanuts"
         ]
       },
       "en_full": {
         "Måndag": [
-          "Panang & Rooster Patties",
-          "Vegetarian: Panang Citrus Grilled Celeriac (V)"
+          "Paneang & Rooster Patties (curry paste made from scratch, rooster patties, orange, lemon, lime, pak choi, kaffir lime, peanuts). Complimentary jasmine rice.",
+          "Vegetarian: Paneang Citrus Grilled Celeriac (V) (curry paste made from scratch, celeriac, soy protein, orange, lemon, lime, pak choi, kaffir lime, peanuts). Complimentary jasmine rice."
         ],
         "Tisdag": [
-          "Panang & Rooster Patties",
-          "Vegetarian: Panang Citrus Grilled Celeriac (V)"
+          "Paneang & Rooster Patties (curry paste made from scratch, rooster patties, orange, lemon, lime, pak choi, kaffir lime, peanuts). Complimentary jasmine rice.",
+          "Vegetarian: Paneang Citrus Grilled Celeriac (V) (curry paste made from scratch, celeriac, soy protein, orange, lemon, lime, pak choi, kaffir lime, peanuts). Complimentary jasmine rice."
         ],
         "Onsdag": [
-          "Panang & Rooster Patties",
-          "Vegetarian: Panang Citrus Grilled Celeriac (V)"
+          "Paneang & Rooster Patties (curry paste made from scratch, rooster patties, orange, lemon, lime, pak choi, kaffir lime, peanuts). Complimentary jasmine rice.",
+          "Vegetarian: Paneang Citrus Grilled Celeriac (V) (curry paste made from scratch, celeriac, soy protein, orange, lemon, lime, pak choi, kaffir lime, peanuts). Complimentary jasmine rice."
         ],
         "Torsdag": [
-          "Panang & Rooster Patties",
-          "Vegetarian: Panang Citrus Grilled Celeriac (V)"
+          "Paneang & Rooster Patties (curry paste made from scratch, rooster patties, orange, lemon, lime, pak choi, kaffir lime, peanuts). Complimentary jasmine rice.",
+          "Vegetarian: Paneang Citrus Grilled Celeriac (V) (curry paste made from scratch, celeriac, soy protein, orange, lemon, lime, pak choi, kaffir lime, peanuts). Complimentary jasmine rice."
         ],
         "Fredag": [
-          "Panang & Rooster Patties",
-          "Vegetarian: Panang Citrus Grilled Celeriac (V)"
+          "Paneang & Rooster Patties (curry paste made from scratch, rooster patties, orange, lemon, lime, pak choi, kaffir lime, peanuts). Complimentary jasmine rice.",
+          "Vegetarian: Paneang Citrus Grilled Celeriac (V) (curry paste made from scratch, celeriac, soy protein, orange, lemon, lime, pak choi, kaffir lime, peanuts). Complimentary jasmine rice."
         ]
       }
     },
