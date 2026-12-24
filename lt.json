@@ -8,7 +8,7 @@
     "2026-12-24",
     "2026-12-25"
   ],
-  "generated": "2026-12-23T17:54:45+00:00",
+  "generated": "2026-12-24T09:11:44+00:00",
   "restaurants": [
     {
       "name": "Bricks Eatery",
@@ -247,68 +247,68 @@
       "menus": {
         "Måndag": [
           "Paneang & Rooster Patties",
-          "Vegetariskt: Paneang Citrus Grilled Celeriac"
+          "Vegetariskt: Paneang Citrus Grilled Celeriac (V)"
         ],
         "Tisdag": [
           "Paneang & Rooster Patties",
-          "Vegetariskt: Paneang Citrus Grilled Celeriac"
+          "Vegetariskt: Paneang Citrus Grilled Celeriac (V)"
         ],
         "Onsdag": [
           "Paneang & Rooster Patties",
-          "Vegetariskt: Paneang Citrus Grilled Celeriac"
+          "Vegetariskt: Paneang Citrus Grilled Celeriac (V)"
         ],
         "Torsdag": [
           "Paneang & Rooster Patties",
-          "Vegetariskt: Paneang Citrus Grilled Celeriac"
+          "Vegetariskt: Paneang Citrus Grilled Celeriac (V)"
         ],
         "Fredag": [
           "Paneang & Rooster Patties",
-          "Vegetariskt: Paneang Citrus Grilled Celeriac"
+          "Vegetariskt: Paneang Citrus Grilled Celeriac (V)"
         ]
       },
       "weekly": true,
       "en": {
         "Måndag": [
-          "Paneang & Rooster Patties",
-          "Vegetarian: Paneang Citrus Grilled Celeriac"
+          "Paneang & rooster patties",
+          "Vegetarian: Paneang citrus grilled celeriac"
         ],
         "Tisdag": [
-          "Paneang & Rooster Patties",
-          "Vegetarian: Paneang Citrus Grilled Celeriac"
+          "Paneang & rooster patties",
+          "Vegetarian: Paneang citrus grilled celeriac"
         ],
         "Onsdag": [
-          "Paneang & Rooster Patties",
-          "Vegetarian: Paneang Citrus Grilled Celeriac"
+          "Paneang & rooster patties",
+          "Vegetarian: Paneang citrus grilled celeriac"
         ],
         "Torsdag": [
-          "Paneang & Rooster Patties",
-          "Vegetarian: Paneang Citrus Grilled Celeriac"
+          "Paneang & rooster patties",
+          "Vegetarian: Paneang citrus grilled celeriac"
         ],
         "Fredag": [
-          "Paneang & Rooster Patties",
-          "Vegetarian: Paneang Citrus Grilled Celeriac"
+          "Paneang & rooster patties",
+          "Vegetarian: Paneang citrus grilled celeriac"
         ]
       },
       "en_full": {
         "Måndag": [
           "Panang & Rooster Patties",
-          "Vegetarian: Panang Citrus Grilled Celeriac"
+          "Vegetarian: Panang Citrus Grilled Celeriac (V)"
         ],
         "Tisdag": [
           "Panang & Rooster Patties",
-          "Vegetarian: Panang Citrus Grilled Celeriac"
+          "Vegetarian: Panang Citrus Grilled Celeriac (V)"
         ],
         "Onsdag": [
           "Panang & Rooster Patties",
-          "Vegetarian: Panang Citrus Grilled Celeriac"
+          "Vegetarian: Panang Citrus Grilled Celeriac (V)"
         ],
         "Torsdag": [
           "Panang & Rooster Patties",
-          "Vegetarian: Panang Citrus Grilled Celeriac"
+          "Vegetarian: Panang Citrus Grilled Celeriac (V)"
         ],
         "Fredag": [
           "Panang & Rooster Patties",
-          "Vegetarian: Panang Citrus Grilled Celeriac"
+          "Vegetarian: Panang Citrus Grilled Celeriac (V)"
         ]
       }
     },
@@ -569,10 +569,11 @@
     }
   ],
   "errors": [
+    "Bricks Eatery: parsed 0 dishes (Gemini fallback: Gemini found no menu on the page) (kept previous)",
     "Smaka på Kina: HTTPSConnectionPool(host='www.smakapakina.se', port=443): Max retries exceeded with url: /meny (Caused by NameResolutionError(\"HTTPSConnection(host='www.smakapakina.se', port=443): Failed to resolve 'www.smakapakina.se' ([Errno -2] Name or service not known)\"))",
-    "Kantin: HTTPSConnectionPool(host='www.kantinlund.se', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.kantinlund.se', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")) (kept previous)",
+    "Restaurang Edison: parsed 0 dishes (Gemini fallback: Gemini found no menu on the page) (kept previous)",
     "Troppo: parser found 0 dishes — menu read by Gemini instead, fix the parser",
-    "Mat och Harmoni: HTTPSConnectionPool(host='www.matochharmoni.se', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.matochharmoni.se', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")) (kept previous)",
-    "Bryggan: sidan visar vecka 51, väntar på vecka 52"
+    "Bryggan: sidan visar vecka 51, väntar på vecka 52",
+    "Inspira: parsed 0 dishes (Gemini fallback: Gemini found no menu on the page) (kept previous)"
   ]
 }
